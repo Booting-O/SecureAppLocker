@@ -101,7 +101,7 @@ jobs:
         if (-not (Test-Path $innoIsl)) {
           Invoke-WebRequest -Uri 'https://raw.githubusercontent.com/jrsoftware/issrc/main/Files/Languages/ChineseSimplified.isl' -OutFile $innoIsl
         }
-        $version = '${{ github.event.inputs.version_tag }}'.TrimStart('v').Split('-','+')[0]
+        $version = ('${{ github.event.inputs.version_tag }}' -split '[-+]')[0].TrimStart('v')
         & $iscc 'installer\SecureAppLocker.iss' "/DPublishDir=$PWD\publish" "/DRepoDir=$PWD" "/DAppVersion=$version"
         if ($LASTEXITCODE -ne 0) { throw "ISCC failed with exit code $LASTEXITCODE" }
         Get-Item '.\SecureAppLocker_Setup.exe' | Select-Object Name, Length | Format-List
