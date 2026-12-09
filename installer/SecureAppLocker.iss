@@ -26,7 +26,7 @@ UninstallDisplayIcon={app}\Manager\SecureAppLocker.Manager.exe
 SetupIconFile={#RepoDir}\SecureAppLocker.Manager\icon.ico
 OutputDir={#RepoDir}
 OutputBaseFilename=SecureAppLocker_Setup
-Compression=lzma2/max
+Compression=lzma2/ultra64
 SolidCompression=yes
 ArchitecturesAllowed=x64compatible
 ArchitecturesInstallIn64BitMode=x64compatible
@@ -62,9 +62,9 @@ chinesesimplified.RemoveDataPrompt=是否同时删除保存在 %ProgramData%\Sec
 chinesesimplified.LaunchManager=启动 SecureAppLocker 管理器
 
 [Files]
-Source: "{#PublishDir}\Service\*"; DestDir: "{app}\Service"; Flags: ignoreversion recursesubdirs createallsubdirs
-Source: "{#PublishDir}\Manager\*"; DestDir: "{app}\Manager"; Flags: ignoreversion recursesubdirs createallsubdirs
-Source: "{#PublishDir}\UI\*"; DestDir: "{app}\UI"; Flags: ignoreversion recursesubdirs createallsubdirs
+Source: "{#PublishDir}\Service\*"; DestDir: "{app}\Service"; Excludes: "*.pdb"; Flags: ignoreversion recursesubdirs createallsubdirs
+Source: "{#PublishDir}\Manager\*"; DestDir: "{app}\Manager"; Excludes: "*.pdb"; Flags: ignoreversion recursesubdirs createallsubdirs
+Source: "{#PublishDir}\UI\*"; DestDir: "{app}\UI"; Excludes: "*.pdb"; Flags: ignoreversion recursesubdirs createallsubdirs
 
 [Icons]
 Name: "{group}\SecureAppLocker Manager"; Filename: "{app}\Manager\SecureAppLocker.Manager.exe"; WorkingDir: "{app}\Manager"
