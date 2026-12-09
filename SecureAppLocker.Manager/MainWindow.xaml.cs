@@ -1284,7 +1284,7 @@ namespace SecureAppLocker.Manager
 
             _config.TimeoutMinutes = (int)TimeoutNumberBox.Value;
             _config.PollingIntervalMs = (int)PollingIntervalBox.Value;
-            await SaveConfigAndNotifyAsync("Protection settings saved successfully.");
+            await SaveConfigAndNotifyAsync(Loc.T("Prot_SettingsSaved", "Protection settings saved successfully."));
         }
 
         private async void EnableLoggingSwitch_Toggled(object sender, RoutedEventArgs e)
@@ -2037,7 +2037,7 @@ namespace SecureAppLocker.Manager
 
             _config.PausedUntilUtc = null;
             UpdatePauseUiState();
-            await SaveConfigAndNotifyAsync("Protection resumed.");
+            await SaveConfigAndNotifyAsync(Loc.T("Prot_Resumed", "Protection resumed."));
         }
 
         private void PauseTimer_Tick(object? sender, object e)
@@ -2046,7 +2046,7 @@ namespace SecureAppLocker.Manager
             {
                 _config.PausedUntilUtc = null;
                 UpdatePauseUiState();
-                ShowSuccess("Timed pause expired. Protection is active again.");
+                ShowSuccess(Loc.T("Prot_PauseExpired", "Timed pause expired. Protection is active again."));
                 return;
             }
 

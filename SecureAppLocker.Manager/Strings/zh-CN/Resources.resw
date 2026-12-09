@@ -745,4 +745,13 @@
   <data name="Lang_Changed" xml:space="preserve">
     <value>语言已更改，重启应用后生效。</value>
   </data>
+  <data name="Prot_SettingsSaved" xml:space="preserve">
+    <value>保护设置已保存。</value>
+  </data>
+  <data name="Prot_Resumed" xml:space="preserve">
+    <value>保护已恢复。</value>
+  </data>
+  <data name="Prot_PauseExpired" xml:space="preserve">
+    <value>定时暂停已到期，保护已重新启用。</value>
+  </data>
 </root>

@@ -745,4 +745,13 @@ Merge adds missing rules while keeping your current settings. Replace All overwr
   <data name="Lang_Changed" xml:space="preserve">
     <value>Language changed. Restart the app to apply.</value>
   </data>
+  <data name="Prot_SettingsSaved" xml:space="preserve">
+    <value>Protection settings saved successfully.</value>
+  </data>
+  <data name="Prot_Resumed" xml:space="preserve">
+    <value>Protection resumed.</value>
+  </data>
+  <data name="Prot_PauseExpired" xml:space="preserve">
+    <value>Timed pause expired. Protection is active again.</value>
+  </data>
 </root>
