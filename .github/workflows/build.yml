@@ -60,20 +60,27 @@ jobs:
     - name: Verify zh-CN resources compiled into PRI
       shell: pwsh
       run: |
+        $makepri = Get-ChildItem 'C:\Program Files (x86)\Windows Kits\10\bin' -Recurse -Filter makepri.exe |
+          Where-Object { $_.FullName -like '*x64*' } |
+          Sort-Object FullName -Descending |
+          Select-Object -First 1
+        if (-not $makepri) { throw 'makepri.exe not found in Windows SDK' }
+        Write-Host "Using $($makepri.FullName)"
         $failures = @()
         foreach ($app in @('Manager', 'UI')) {
           $pri = Get-ChildItem "publish/$app" -Filter '*.pri' |
             Where-Object { $_.Name -like 'SecureAppLocker*' } |
             Select-Object -First 1
           if (-not $pri) { $failures += "no app PRI found in publish/$app"; continue }
-          $text = [System.Text.Encoding]::Unicode.GetString([System.IO.File]::ReadAllBytes($pri.FullName))
-          $markers = @('zh-CN', '语言', '简体中文')
-          $found = @($markers | Where-Object { $text.Contains($_) })
-          if ($found.Count -eq 0) {
-            $failures += "$($pri.Name) contains no zh-CN markers"
-          } else {
-            Write-Host "$($pri.FullName): zh-CN markers found: $($found -join ', ')"
-          }
+          $dump = Join-Path $env:RUNNER_TEMP "$($pri.BaseName)-dump.xml"
+          & $makepri.FullName dump /if $pri.FullName /of $dump | Out-Null
+          if ($LASTEXITCODE -ne 0) { $failures += "makepri dump failed for $($pri.Name)"; continue }
+          $xml = Get-Content $dump -Raw
+          $zh = @([regex]::Matches($xml, '(?i)language-zh-cn')).Count
+          $en = @([regex]::Matches($xml, '(?i)language-en-us')).Count
+          Write-Host "$($pri.Name): language-zh-CN candidates=$zh, language-en-US candidates=$en"
+          if ($zh -eq 0) { $failures += "$($pri.Name) has no language-zh-CN candidates" }
+          if ($en -eq 0) { $failures += "$($pri.Name) has no language-en-US candidates" }
         }
         if ($failures.Count -gt 0) { throw "PRI verification failed:`n$($failures -join "`n")" }
 
