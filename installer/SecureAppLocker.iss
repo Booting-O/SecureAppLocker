@@ -50,16 +50,16 @@ UninstallPwdWrong=Incorrect password. Uninstallation cancelled.
 RemoveDataPrompt=Do you also want to delete the settings, logs and configuration stored in %ProgramData%\SecureAppLocker?
 LaunchManager=Launch SecureAppLocker Manager
 
-PwdFormTitle.chinesesimplified=SecureAppLocker 安装向导
-PwdIntro.chinesesimplified=为防止未经授权的卸载，请设置一个卸载密码。卸载 SecureAppLocker 时需要输入该密码，请妥善保管。
-PwdLabel.chinesesimplified=卸载密码：
-PwdConfirmLabel.chinesesimplified=确认密码：
-PwdEmpty.chinesesimplified=密码不能为空。
-PwdMismatch.chinesesimplified=两次输入的密码不一致。
-UninstallPwdPrompt.chinesesimplified=SecureAppLocker 受卸载密码保护。%n%n请输入卸载密码以继续：
-UninstallPwdWrong.chinesesimplified=密码错误，已取消卸载。
-RemoveDataPrompt.chinesesimplified=是否同时删除保存在 %ProgramData%\SecureAppLocker 中的设置、日志与配置？
-LaunchManager.chinesesimplified=启动 SecureAppLocker 管理器
+chinesesimplified.PwdFormTitle=SecureAppLocker 安装向导
+chinesesimplified.PwdIntro=为防止未经授权的卸载，请设置一个卸载密码。卸载 SecureAppLocker 时需要输入该密码，请妥善保管。
+chinesesimplified.PwdLabel=卸载密码：
+chinesesimplified.PwdConfirmLabel=确认密码：
+chinesesimplified.PwdEmpty=密码不能为空。
+chinesesimplified.PwdMismatch=两次输入的密码不一致。
+chinesesimplified.UninstallPwdPrompt=SecureAppLocker 受卸载密码保护。%n%n请输入卸载密码以继续：
+chinesesimplified.UninstallPwdWrong=密码错误，已取消卸载。
+chinesesimplified.RemoveDataPrompt=是否同时删除保存在 %ProgramData%\SecureAppLocker 中的设置、日志与配置？
+chinesesimplified.LaunchManager=启动 SecureAppLocker 管理器
 
 [Files]
 Source: "{#PublishDir}\Service\*"; DestDir: "{app}\Service"; Flags: ignoreversion recursesubdirs createallsubdirs
@@ -78,7 +78,7 @@ Filename: "{sys}\sc.exe"; Parameters: "create SecureAppLockerService binPath= ""
 Filename: "{sys}\sc.exe"; Parameters: "description SecureAppLockerService ""SecureAppLocker background watchdog service"""; Flags: runhidden
 Filename: "{sys}\net.exe"; Parameters: "start SecureAppLockerService"; Flags: runhidden
 Filename: "{app}\UI\SecureAppLocker.UI.exe"; Flags: runasoriginaluser nowait
-Filename: "{app}\Manager\SecureAppLocker.Manager.exe"; Description: "{cm:LaunchManager}"; Flags: postinstall shellexec runasoriginaluser nowait unchecked
+Filename: "{app}\Manager\SecureAppLocker.Manager.exe"; Description: "{cm:LaunchManager}"; Flags: postinstall shellexec nowait unchecked
 
 [UninstallRun]
 Filename: "{sys}\taskkill.exe"; Parameters: "/f /im SecureAppLocker.UI.exe"; Flags: runhidden
@@ -262,7 +262,7 @@ begin
         Result := False;
         Exit;
       end;
-      if CompareText(GetSHA1OfUnicodeString(Pwd), Stored) = 0 then
+      if GetSHA1OfUnicodeString(Pwd) = Stored then
         Exit;
       MsgBox(CustomMessage('UninstallPwdWrong'), mbError, MB_OK);
     end;
