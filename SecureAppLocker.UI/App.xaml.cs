@@ -7,6 +7,8 @@ using System.Security.AccessControl;
 using System.Security.Principal;
 using System.Threading.Tasks;
 using Microsoft.UI.Xaml;
+using Microsoft.Windows.Globalization;
+using SecureAppLocker.Core;
 
 namespace SecureAppLocker.UI
 {
@@ -16,6 +18,7 @@ namespace SecureAppLocker.UI
 
 		public App()
 		{
+			ApplicationLanguages.PrimaryLanguageOverride = AppLanguage.Resolve();
 			this.InitializeComponent();
 			this.UnhandledException += App_UnhandledException;
 		}

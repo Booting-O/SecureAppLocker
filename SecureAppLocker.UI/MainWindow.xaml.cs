@@ -68,7 +68,7 @@ namespace SecureAppLocker.UI
 			
 			if (_isTrustedRun && _isElevated)
 			{
-				AppPathText.Text = $"🛡️ [Elevated] {displayName}";
+				AppPathText.Text = string.Format(Loc.T("Prompt_Elevated", "🛡️ [Elevated] {0}"), displayName);
 			}
 			else
 			{
@@ -192,7 +192,7 @@ namespace SecureAppLocker.UI
 
 			PasswordInput.IsEnabled = false;
 			RunAsAdminCheckBox.IsEnabled = false;
-			PasswordInput.Header = "Verifying...";
+			PasswordInput.Header = Loc.T("Prompt_Verifying", "Verifying...");
 			
 			string? response = null;
 
@@ -255,13 +255,13 @@ namespace SecureAppLocker.UI
 			else if (response == "INVALID" || response == "FAIL")
 			{
 				PasswordInput.Password = string.Empty;
-				PasswordInput.Header = new Microsoft.UI.Xaml.Controls.TextBlock { Text = "Incorrect password.", Foreground = new Microsoft.UI.Xaml.Media.SolidColorBrush(Microsoft.UI.Colors.Red) };
+				PasswordInput.Header = new Microsoft.UI.Xaml.Controls.TextBlock { Text = Loc.T("Prompt_Incorrect", "Incorrect password."), Foreground = new Microsoft.UI.Xaml.Media.SolidColorBrush(Microsoft.UI.Colors.Red) };
 			}
 			else
 			{
 				// Covers TimeoutException, IOException, or completely null responses
 				PasswordInput.Password = string.Empty;
-				PasswordInput.Header = new Microsoft.UI.Xaml.Controls.TextBlock { Text = "Error contacting Service.", Foreground = new Microsoft.UI.Xaml.Media.SolidColorBrush(Microsoft.UI.Colors.Red) };
+				PasswordInput.Header = new Microsoft.UI.Xaml.Controls.TextBlock { Text = Loc.T("Prompt_ServiceError", "Error contacting Service."), Foreground = new Microsoft.UI.Xaml.Media.SolidColorBrush(Microsoft.UI.Colors.Red) };
 			}
 		}
 

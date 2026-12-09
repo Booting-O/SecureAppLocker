@@ -1,0 +1,748 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="NavApps.Content" xml:space="preserve">
+    <value>Apps</value>
+  </data>
+  <data name="NavProtection.Content" xml:space="preserve">
+    <value>Protection</value>
+  </data>
+  <data name="NavUsbKeys.Content" xml:space="preserve">
+    <value>USB Keys</value>
+  </data>
+  <data name="NavPassword.Content" xml:space="preserve">
+    <value>Password</value>
+  </data>
+  <data name="NavBackupLogs.Content" xml:space="preserve">
+    <value>Backup &amp; Logs</value>
+  </data>
+  <data name="NavAudit.Content" xml:space="preserve">
+    <value>Audit Logs</value>
+  </data>
+  <data name="NavAbout.Content" xml:space="preserve">
+    <value>About</value>
+  </data>
+  <data name="PageTitle.Text" xml:space="preserve">
+    <value>Apps</value>
+  </data>
+  <data name="AppsAddTitle.Text" xml:space="preserve">
+    <value>Add Application</value>
+  </data>
+  <data name="BtnSelectStartMenu.Content" xml:space="preserve">
+    <value>Select from Start Menu...</value>
+  </data>
+  <data name="BtnBrowseApp.Content" xml:space="preserve">
+    <value>Browse &amp; Add Executable...</value>
+  </data>
+  <data name="AppsBlockedTitle.Text" xml:space="preserve">
+    <value>Blocked Executables</value>
+  </data>
+  <data name="BtnRemoveApp.ToolTipService.ToolTip" xml:space="preserve">
+    <value>Remove App</value>
+  </data>
+  <data name="SystemToolsTitle.Text" xml:space="preserve">
+    <value>System Hardening Tools (Managed)</value>
+  </data>
+  <data name="BtnSaveApps.Content" xml:space="preserve">
+    <value>Save Configuration</value>
+  </data>
+  <data name="ProtMasterTitle.Text" xml:space="preserve">
+    <value>Master Protection Switch</value>
+  </data>
+  <data name="ProtMasterDesc.Text" xml:space="preserve">
+    <value>Arm or disarm all configured application locks globally.</value>
+  </data>
+  <data name="SwitchMaster.OnContent" xml:space="preserve">
+    <value>Active</value>
+  </data>
+  <data name="SwitchMaster.OffContent" xml:space="preserve">
+    <value>Disabled</value>
+  </data>
+  <data name="ProtPauseTitle.Text" xml:space="preserve">
+    <value>Temporary Pause (Auto-Rearm)</value>
+  </data>
+  <data name="BtnPause5.Content" xml:space="preserve">
+    <value>5m</value>
+  </data>
+  <data name="BtnPause15.Content" xml:space="preserve">
+    <value>15m</value>
+  </data>
+  <data name="BtnPause30.Content" xml:space="preserve">
+    <value>30m</value>
+  </data>
+  <data name="BtnPause60.Content" xml:space="preserve">
+    <value>60m</value>
+  </data>
+  <data name="BtnResumeNow.Content" xml:space="preserve">
+    <value>Resume Now</value>
+  </data>
+  <data name="ProtHardeningTitle.Text" xml:space="preserve">
+    <value>System Hardening</value>
+  </data>
+  <data name="ProtHardeningDesc.Text" xml:space="preserve">
+    <value>Lock OS management tools (Task Manager, Registry Editor, Terminals, MMC).</value>
+  </data>
+  <data name="SwitchHardening.OnContent" xml:space="preserve">
+    <value>Enabled</value>
+  </data>
+  <data name="SwitchHardening.OffContent" xml:space="preserve">
+    <value>Disabled</value>
+  </data>
+  <data name="ProtBehaviorTitle.Text" xml:space="preserve">
+    <value>Unlock &amp; Scanning Behavior</value>
+  </data>
+  <data name="UnlockModeRadio.Header" xml:space="preserve">
+    <value>Unlock Mode</value>
+  </data>
+  <data name="RbAppSpecific.Content" xml:space="preserve">
+    <value>App Specific</value>
+  </data>
+  <data name="RbGlobal.Content" xml:space="preserve">
+    <value>Global (Unlock All)</value>
+  </data>
+  <data name="TimeoutBox.Header" xml:space="preserve">
+    <value>Timeout Duration (Minutes)</value>
+  </data>
+  <data name="PollingBox.Header" xml:space="preserve">
+    <value>Process Scanning Interval (ms)</value>
+  </data>
+  <data name="PollingBox.ToolTipService.ToolTip" xml:space="preserve">
+    <value>Lower values lock apps faster but use more CPU.</value>
+  </data>
+  <data name="BtnSaveSettings.Content" xml:space="preserve">
+    <value>Save Settings</value>
+  </data>
+  <data name="UsbTitle.Text" xml:space="preserve">
+    <value>Hardware USB Key</value>
+  </data>
+  <data name="UsbDesc.Text" xml:space="preserve">
+    <value>Plug in a registered USB drive to bypass password prompts. Removing it immediately resets all unlock caches.</value>
+  </data>
+  <data name="UsbStatus.Text" xml:space="preserve">
+    <value>No registered USB key connected.</value>
+  </data>
+  <data name="BtnRevokeUsbKey.ToolTipService.ToolTip" xml:space="preserve">
+    <value>Revoke USB Key</value>
+  </data>
+  <data name="BtnUsbRefresh.Content" xml:space="preserve">
+    <value>Refresh</value>
+  </data>
+  <data name="BtnRegisterUsb.Content" xml:space="preserve">
+    <value>Register USB Drive...</value>
+  </data>
+  <data name="PwdChangeTitle.Text" xml:space="preserve">
+    <value>Change Password</value>
+  </data>
+  <data name="PwdOld.Header" xml:space="preserve">
+    <value>Current Password</value>
+  </data>
+  <data name="PwdNew.Header" xml:space="preserve">
+    <value>New Password</value>
+  </data>
+  <data name="PwdConfirm.Header" xml:space="preserve">
+    <value>Confirm New Password</value>
+  </data>
+  <data name="BtnUpdatePassword.Content" xml:space="preserve">
+    <value>Update Password</value>
+  </data>
+  <data name="PwdRecoveryTitle.Text" xml:space="preserve">
+    <value>Recovery Key Backup</value>
+  </data>
+  <data name="PwdRecoveryDesc.Text" xml:space="preserve">
+    <value>View your locally encrypted offline recovery code after confirming your Master Password.</value>
+  </data>
+  <data name="BtnViewRecovery.Content" xml:space="preserve">
+    <value>View Recovery Key</value>
+  </data>
+  <data name="BackupTitle.Text" xml:space="preserve">
+    <value>Configuration Backup</value>
+  </data>
+  <data name="BackupDesc.Text" xml:space="preserve">
+    <value>Export or import protected apps, trusted exceptions, and general settings as JSON. Passwords, recovery keys, and USB keys are not included.</value>
+  </data>
+  <data name="BtnExportJson.Content" xml:space="preserve">
+    <value>Export JSON...</value>
+  </data>
+  <data name="BtnImportJson.Content" xml:space="preserve">
+    <value>Import JSON...</value>
+  </data>
+  <data name="LogTitle.Text" xml:space="preserve">
+    <value>File Activity Logging</value>
+  </data>
+  <data name="LogDesc.Text" xml:space="preserve">
+    <value>Write killed processes and unlock events to daily text log files.</value>
+  </data>
+  <data name="SwitchLogging.OnContent" xml:space="preserve">
+    <value>Enabled</value>
+  </data>
+  <data name="SwitchLogging.OffContent" xml:space="preserve">
+    <value>Disabled</value>
+  </data>
+  <data name="AuditTrustedTitle.Text" xml:space="preserve">
+    <value>Trusted Exceptions</value>
+  </data>
+  <data name="AuditTrustedParents.Text" xml:space="preserve">
+    <value>Trusted Parents</value>
+  </data>
+  <data name="BtnUntrustParent.ToolTipService.ToolTip" xml:space="preserve">
+    <value>Remove Trust</value>
+  </data>
+  <data name="AuditTrustedCommands.Text" xml:space="preserve">
+    <value>Trusted Commands</value>
+  </data>
+  <data name="BtnEditCommand.ToolTipService.ToolTip" xml:space="preserve">
+    <value>Edit Trust Rule</value>
+  </data>
+  <data name="BtnUntrustCommand.ToolTipService.ToolTip" xml:space="preserve">
+    <value>Remove Trust</value>
+  </data>
+  <data name="AuditGhostTitle.Text" xml:space="preserve">
+    <value>Blocked Ghost Processes</value>
+  </data>
+  <data name="BtnClearAudit.Content" xml:space="preserve">
+    <value>Clear All</value>
+  </data>
+  <data name="BtnRefreshAudit.Content" xml:space="preserve">
+    <value>Refresh</value>
+  </data>
+  <data name="AuditParentLabel.Text" xml:space="preserve">
+    <value>Parent:</value>
+  </data>
+  <data name="AuditCmdLabel.Text" xml:space="preserve">
+    <value>CmdLine:</value>
+  </data>
+  <data name="BtnTrustParent.Content" xml:space="preserve">
+    <value>Trust Parent</value>
+  </data>
+  <data name="BtnTrustCommand.Content" xml:space="preserve">
+    <value>Trust Command</value>
+  </data>
+  <data name="BtnIgnoreLog.Content" xml:space="preserve">
+    <value>Ignore</value>
+  </data>
+  <data name="BtnIgnoreLog.ToolTipService.ToolTip" xml:space="preserve">
+    <value>Remove this log entry</value>
+  </data>
+  <data name="AboutVersion.Text" xml:space="preserve">
+    <value>Version 1.2.0</value>
+  </data>
+  <data name="AboutDesc.Text" xml:space="preserve">
+    <value>System-level application locker for Windows by Osman Onur Koç</value>
+  </data>
+  <data name="BtnCopyVersion.Content" xml:space="preserve">
+    <value>Copy version</value>
+  </data>
+  <data name="AboutUpdatesTitle.Text" xml:space="preserve">
+    <value>Updates</value>
+  </data>
+  <data name="UpdateStatus.Text" xml:space="preserve">
+    <value>Check GitHub for the latest release.</value>
+  </data>
+  <data name="BtnDownloadUpdate.Content" xml:space="preserve">
+    <value>Download on GitHub</value>
+  </data>
+  <data name="BtnCheckUpdates.Content" xml:space="preserve">
+    <value>Check for Updates</value>
+  </data>
+  <data name="AboutLinksTitle.Text" xml:space="preserve">
+    <value>Links &amp; Resources</value>
+  </data>
+  <data name="LinkRepo.Content" xml:space="preserve">
+    <value>GitHub Repository</value>
+  </data>
+  <data name="LinkReleases.Content" xml:space="preserve">
+    <value>Releases &amp; Changelog</value>
+  </data>
+  <data name="LinkIssue.Content" xml:space="preserve">
+    <value>Report an Issue</value>
+  </data>
+  <data name="LinkSite.Content" xml:space="preserve">
+    <value>Developer Website (osmanonurkoc.com)</value>
+  </data>
+  <data name="AboutLicenseTitle.Text" xml:space="preserve">
+    <value>License</value>
+  </data>
+  <data name="AboutLicenseDesc.Text" xml:space="preserve">
+    <value>SecureAppLocker is open-source software released under the MIT License.</value>
+  </data>
+  <data name="LinkLicense.Content" xml:space="preserve">
+    <value>View MIT License on GitHub</value>
+  </data>
+  <data name="Auth_PasswordPlaceholder" xml:space="preserve">
+    <value>Enter Master Password</value>
+  </data>
+  <data name="Auth_Title" xml:space="preserve">
+    <value>Authentication Required</value>
+  </data>
+  <data name="Auth_Login" xml:space="preserve">
+    <value>Login</value>
+  </data>
+  <data name="Auth_Recover" xml:space="preserve">
+    <value>Recover</value>
+  </data>
+  <data name="Common_Cancel" xml:space="preserve">
+    <value>Cancel</value>
+  </data>
+  <data name="Auth_Invalid" xml:space="preserve">
+    <value>Invalid master password. Please try again.</value>
+  </data>
+  <data name="Rec_KeyPlaceholder" xml:space="preserve">
+    <value>Enter Recovery Key (SAL-XXXX...)</value>
+  </data>
+  <data name="Rec_NewPlaceholder" xml:space="preserve">
+    <value>Enter New Master Password</value>
+  </data>
+  <data name="Rec_ConfirmPlaceholder" xml:space="preserve">
+    <value>Confirm New Master Password</value>
+  </data>
+  <data name="Rec_Title" xml:space="preserve">
+    <value>Offline Master Password Recovery</value>
+  </data>
+  <data name="Rec_Reset" xml:space="preserve">
+    <value>Reset Password</value>
+  </data>
+  <data name="Rec_Back" xml:space="preserve">
+    <value>Back to Login</value>
+  </data>
+  <data name="Rec_None" xml:space="preserve">
+    <value>No recovery key was ever generated.</value>
+  </data>
+  <data name="Rec_Invalid" xml:space="preserve">
+    <value>Invalid recovery key. Please check and try again.</value>
+  </data>
+  <data name="Rec_Mismatch" xml:space="preserve">
+    <value>New passwords do not match or are empty.</value>
+  </data>
+  <data name="Common_IpcSaveFailed" xml:space="preserve">
+    <value>Failed to save configuration via IPC.</value>
+  </data>
+  <data name="Rec_Success" xml:space="preserve">
+    <value>Master Password reset successfully via Recovery Key.</value>
+  </data>
+  <data name="Setup_FirstTime" xml:space="preserve">
+    <value>First time setup: Please set a new Master Password.</value>
+  </data>
+  <data name="Audit_Cleared" xml:space="preserve">
+    <value>All audit logs cleared successfully.</value>
+  </data>
+  <data name="Trust_ParentLabel" xml:space="preserve">
+    <value>Parent Process Name (Supports * wildcard):</value>
+  </data>
+  <data name="Trust_ParentHint" xml:space="preserve">
+    <value>You can use the '*' wildcard to trust changing version numbers (e.g., 'VSCodeUserSetup-*.tmp').</value>
+  </data>
+  <data name="Trust_ParentTitle" xml:space="preserve">
+    <value>Trust Parent Process</value>
+  </data>
+  <data name="Trust_ParentBtn" xml:space="preserve">
+    <value>Trust Parent</value>
+  </data>
+  <data name="Trust_CmdParentLabel" xml:space="preserve">
+    <value>Parent Process (Supports * wildcard):</value>
+  </data>
+  <data name="Trust_CmdSnippetLabel" xml:space="preserve">
+    <value>Command Snippet:</value>
+  </data>
+  <data name="Trust_CmdHint" xml:space="preserve">
+    <value>Dynamic parameters like random session IDs or pipe names change on every launch. Please trim the command snippet below to a static, unique keyword (e.g. 'xdm-app-host.exe') so it can match future executions.</value>
+  </data>
+  <data name="Trust_CmdTitle" xml:space="preserve">
+    <value>Trust Command Snippet</value>
+  </data>
+  <data name="Trust_CmdBtn" xml:space="preserve">
+    <value>Trust Snippet</value>
+  </data>
+  <data name="Trust_CmdAdded" xml:space="preserve">
+    <value>Command rule added to trusted list.</value>
+  </data>
+  <data name="Trust_CmdExists" xml:space="preserve">
+    <value>This command rule is already trusted.</value>
+  </data>
+  <data name="Trust_CmdEditHint" xml:space="preserve">
+    <value>Edit the command snippet. Keep only the static, unique keywords to match future executions.</value>
+  </data>
+  <data name="Trust_EditTitle" xml:space="preserve">
+    <value>Edit Trusted Rule</value>
+  </data>
+  <data name="Trust_EditSave" xml:space="preserve">
+    <value>Save Changes</value>
+  </data>
+  <data name="Trust_CmdUpdated" xml:space="preserve">
+    <value>Command rule updated successfully.</value>
+  </data>
+  <data name="Trust_CmdRemoved" xml:space="preserve">
+    <value>Command rule removed from trusted list.</value>
+  </data>
+  <data name="Audit_Refreshed" xml:space="preserve">
+    <value>Audit logs refreshed.</value>
+  </data>
+  <data name="PageTitle_Apps" xml:space="preserve">
+    <value>Apps</value>
+  </data>
+  <data name="PageTitle_Protection" xml:space="preserve">
+    <value>Protection</value>
+  </data>
+  <data name="PageTitle_UsbKeys" xml:space="preserve">
+    <value>USB Keys</value>
+  </data>
+  <data name="PageTitle_Password" xml:space="preserve">
+    <value>Password</value>
+  </data>
+  <data name="PageTitle_BackupLogs" xml:space="preserve">
+    <value>Backup &amp; Logs</value>
+  </data>
+  <data name="PageTitle_Audit" xml:space="preserve">
+    <value>Audit Logs</value>
+  </data>
+  <data name="PageTitle_About" xml:space="preserve">
+    <value>About</value>
+  </data>
+  <data name="Common_Copied" xml:space="preserve">
+    <value>Copied!</value>
+  </data>
+  <data name="Common_CopyVersion" xml:space="preserve">
+    <value>Copy version</value>
+  </data>
+  <data name="Update_Checking" xml:space="preserve">
+    <value>Checking for updates...</value>
+  </data>
+  <data name="File_SelectAppTitle" xml:space="preserve">
+    <value>Select Application to Lock</value>
+  </data>
+  <data name="Start_None" xml:space="preserve">
+    <value>No additional Win32 applications were found in the Start Menu.</value>
+  </data>
+  <data name="Start_SearchPlaceholder" xml:space="preserve">
+    <value>Search applications...</value>
+  </data>
+  <data name="Start_Title" xml:space="preserve">
+    <value>Select from Start Menu</value>
+  </data>
+  <data name="Start_Add" xml:space="preserve">
+    <value>Add Selected</value>
+  </data>
+  <data name="Start_UtilitiesHeader" xml:space="preserve">
+    <value>Uninstallers &amp; Utilities</value>
+  </data>
+  <data name="Start_AddedOne" xml:space="preserve">
+    <value>1 application added. Click 'Save Configuration' to apply.</value>
+  </data>
+  <data name="Start_AlreadyListed" xml:space="preserve">
+    <value>Selected applications are already in the protection list.</value>
+  </data>
+  <data name="File_ExportTitle" xml:space="preserve">
+    <value>Export Configuration Backup</value>
+  </data>
+  <data name="File_ImportTitle" xml:space="preserve">
+    <value>Import Configuration Backup</value>
+  </data>
+  <data name="Usb_NoneRegistered" xml:space="preserve">
+    <value>No USB keys registered.</value>
+  </data>
+  <data name="Usb_NotConnected" xml:space="preserve">
+    <value>Registered USB key not connected.</value>
+  </data>
+  <data name="Usb_NoDrives" xml:space="preserve">
+    <value>No USB storage drives detected. Plug in a USB drive and try again.</value>
+  </data>
+  <data name="Usb_KeyLabelHeader" xml:space="preserve">
+    <value>Key Label</value>
+  </data>
+  <data name="Usb_KeyLabelPlaceholder" xml:space="preserve">
+    <value>e.g., Main USB Key</value>
+  </data>
+  <data name="Usb_ProvisionInfo" xml:space="preserve">
+    <value>A hidden 256-bit key file (.salkey) will be written to the selected USB drive and bound to its hardware ID and Volume GUID.</value>
+  </data>
+  <data name="Usb_RegisterTitle" xml:space="preserve">
+    <value>Register Hardware USB Key</value>
+  </data>
+  <data name="Usb_RegisterBtn" xml:space="preserve">
+    <value>Register</value>
+  </data>
+  <data name="Backup_Invalid" xml:space="preserve">
+    <value>The selected file is not a valid SecureAppLocker backup.</value>
+  </data>
+  <data name="Backup_ParseFailed" xml:space="preserve">
+    <value>Failed to parse the selected backup file.</value>
+  </data>
+  <data name="Backup_ImportTitle" xml:space="preserve">
+    <value>Import Configuration Backup</value>
+  </data>
+  <data name="Backup_Merge" xml:space="preserve">
+    <value>Merge</value>
+  </data>
+  <data name="Backup_ReplaceAll" xml:space="preserve">
+    <value>Replace All</value>
+  </data>
+  <data name="Backup_IpcFailed" xml:space="preserve">
+    <value>Failed to save imported configuration via IPC.</value>
+  </data>
+  <data name="Backup_Restored" xml:space="preserve">
+    <value>Configuration restored from backup.</value>
+  </data>
+  <data name="Backup_Merged" xml:space="preserve">
+    <value>Backup rules merged into current configuration.</value>
+  </data>
+  <data name="Pwd_Empty" xml:space="preserve">
+    <value>New password cannot be empty.</value>
+  </data>
+  <data name="Pwd_Mismatch" xml:space="preserve">
+    <value>New passwords do not match.</value>
+  </data>
+  <data name="Pwd_InvalidChars" xml:space="preserve">
+    <value>Password contains invalid characters. Use only English letters, numbers, and standard punctuation.</value>
+  </data>
+  <data name="Pwd_IncorrectCurrent" xml:space="preserve">
+    <value>Incorrect current password.</value>
+  </data>
+  <data name="Pwd_Updated" xml:space="preserve">
+    <value>Master Password updated successfully.</value>
+  </data>
+  <data name="Recovery_CopyBtn" xml:space="preserve">
+    <value>Copy to Clipboard</value>
+  </data>
+  <data name="Recovery_SavedBtn" xml:space="preserve">
+    <value>I have saved it</value>
+  </data>
+  <data name="Recovery_NoneView" xml:space="preserve">
+    <value>No recovery key available to view. Please change your master password to generate one.</value>
+  </data>
+  <data name="Recovery_VerifyHint" xml:space="preserve">
+    <value>Verify your Master Password to view your recovery key.</value>
+  </data>
+  <data name="Recovery_VerifyTitle" xml:space="preserve">
+    <value>Verify Password</value>
+  </data>
+  <data name="Recovery_VerifyBtn" xml:space="preserve">
+    <value>Verify</value>
+  </data>
+  <data name="Common_IncorrectPassword" xml:space="preserve">
+    <value>Incorrect password. Please try again.</value>
+  </data>
+  <data name="Common_IpcUnavailable" xml:space="preserve">
+    <value>Failed to save configuration via IPC. Service might be unavailable.</value>
+  </data>
+  <data name="Update_ParseFailed" xml:space="preserve">
+    <value>Failed to parse version information from GitHub.</value>
+  </data>
+  <data name="Update_Timeout" xml:space="preserve">
+    <value>Update check timed out.</value>
+  </data>
+  <data name="Update_Unreachable" xml:space="preserve">
+    <value>Unable to reach GitHub. Check your internet connection.</value>
+  </data>
+  <data name="Trust_ParentAdded" xml:space="preserve">
+    <value>'{0}' added to trusted parents.</value>
+  </data>
+  <data name="Trust_ParentExists" xml:space="preserve">
+    <value>'{0}' is already trusted.</value>
+  </data>
+  <data name="Trust_ParentRemoved" xml:space="preserve">
+    <value>'{0}' removed from trusted parents.</value>
+  </data>
+  <data name="About_Version" xml:space="preserve">
+    <value>Version {0}</value>
+  </data>
+  <data name="Update_OpenFailed" xml:space="preserve">
+    <value>Failed to open release page: {0}</value>
+  </data>
+  <data name="Update_Available" xml:space="preserve">
+    <value>Update available: v{0} (current: v{1}).</value>
+  </data>
+  <data name="Update_UpToDate" xml:space="preserve">
+    <value>You're up to date (v{0}).</value>
+  </data>
+  <data name="Apps_AlreadyListed" xml:space="preserve">
+    <value>{0} is already in the protection list.</value>
+  </data>
+  <data name="Apps_PickerFailed" xml:space="preserve">
+    <value>Failed to open file picker or read metadata: {0}</value>
+  </data>
+  <data name="Start_ScanFailed" xml:space="preserve">
+    <value>Failed to scan Start Menu applications: {0}</value>
+  </data>
+  <data name="Start_AddCount" xml:space="preserve">
+    <value>Add Selected ({0})</value>
+  </data>
+  <data name="Start_AddedMany" xml:space="preserve">
+    <value>{0} applications added. Click 'Save Configuration' to apply.</value>
+  </data>
+  <data name="Hardening_Enabled" xml:space="preserve">
+    <value>System Hardening Enabled: OS tools are locked.</value>
+  </data>
+  <data name="Logging_Enabled" xml:space="preserve">
+    <value>File Activity Logging enabled.</value>
+  </data>
+  <data name="Usb_Connected" xml:space="preserve">
+    <value>Connected and active: {0} ({1})</value>
+  </data>
+  <data name="Usb_ScanFailed" xml:space="preserve">
+    <value>Failed to scan USB drives: {0}</value>
+  </data>
+  <data name="Usb_Details" xml:space="preserve">
+    <value>Volume GUID: {0}
+Hardware ID: {1}</value>
+  </data>
+  <data name="Usb_Registered" xml:space="preserve">
+    <value>USB key '{0}' registered.</value>
+  </data>
+  <data name="Usb_RegisterFailed" xml:space="preserve">
+    <value>Failed to register USB key: {0}</value>
+  </data>
+  <data name="Usb_Revoked" xml:space="preserve">
+    <value>USB key '{0}' revoked.</value>
+  </data>
+  <data name="Backup_Exported" xml:space="preserve">
+    <value>Configuration exported to {0}.</value>
+  </data>
+  <data name="Backup_ExportFailed" xml:space="preserve">
+    <value>Failed to export configuration: {0}</value>
+  </data>
+  <data name="Backup_ImportFailed" xml:space="preserve">
+    <value>Failed to import configuration: {0}</value>
+  </data>
+  <data name="Recovery_GeneratedTitle" xml:space="preserve">
+    <value>Recovery Code Generated</value>
+  </data>
+  <data name="Common_SaveFailed" xml:space="preserve">
+    <value>Failed to save configuration: {0}</value>
+  </data>
+  <data name="Recovery_SaveHint" xml:space="preserve">
+    <value>{0}
+
+Please save this securely offline. You will need it to reset your password if you forget it.</value>
+  </data>
+  <data name="Recovery_ViewTitle" xml:space="preserve">
+    <value>Recovery Key Backup</value>
+  </data>
+  <data name="Recovery_DecryptFailed" xml:space="preserve">
+    <value>Failed to decrypt recovery key: {0}</value>
+  </data>
+  <data name="Prot_Activated" xml:space="preserve">
+    <value>Protection Activated.</value>
+  </data>
+  <data name="Prot_Paused" xml:space="preserve">
+    <value>Protection paused for {0} minutes. It will auto-rearm automatically.</value>
+  </data>
+  <data name="Prot_PauseStatus" xml:space="preserve">
+    <value>Paused. Auto-rearms in {0}m {1:D2}s (at {2}).</value>
+  </data>
+  <data name="Update_HttpFailed" xml:space="preserve">
+    <value>Could not check for updates (HTTP {0}).</value>
+  </data>
+  <data name="Hardening_Disabled" xml:space="preserve">
+    <value>System Hardening Disabled.</value>
+  </data>
+  <data name="Logging_Disabled" xml:space="preserve">
+    <value>File Activity Logging disabled.</value>
+  </data>
+  <data name="Prot_Deactivated" xml:space="preserve">
+    <value>Protection Deactivated.</value>
+  </data>
+  <data name="Recovery_GeneratedSubtitle" xml:space="preserve">
+    <value>Your offline recovery code is:</value>
+  </data>
+  <data name="Recovery_ViewSubtitle" xml:space="preserve">
+    <value>Your current recovery code is:</value>
+  </data>
+  <data name="Common_ConfigSaved" xml:space="preserve">
+    <value>Configuration saved successfully.</value>
+  </data>
+  <data name="Backup_Summary" xml:space="preserve">
+    <value>Protected Apps: {0}
+System Hardening: {1}
+Trusted Parents: {2}
+Trusted Commands: {3}
+Unlock Mode: {4} ({5} min, {6} ms)
+
+Merge adds missing rules while keeping your current settings. Replace All overwrites your current rules and settings. Your master password and recovery key are never modified.</value>
+  </data>
+  <data name="Backup_SummaryHardeningOn" xml:space="preserve">
+    <value>Enabled</value>
+  </data>
+  <data name="Backup_SummaryHardeningOff" xml:space="preserve">
+    <value>Disabled</value>
+  </data>
+  <data name="Backup_ModeAppSpecific" xml:space="preserve">
+    <value>App Specific</value>
+  </data>
+  <data name="Backup_ModeGlobal" xml:space="preserve">
+    <value>Global</value>
+  </data>
+  <data name="LangTitle.Text" xml:space="preserve">
+    <value>Language</value>
+  </data>
+  <data name="LangDesc.Text" xml:space="preserve">
+    <value>Choose the interface language. Restart the app to apply.</value>
+  </data>
+  <data name="LangOptSystem.Content" xml:space="preserve">
+    <value>Follow system</value>
+  </data>
+  <data name="LangOptZh.Content" xml:space="preserve">
+    <value>简体中文</value>
+  </data>
+  <data name="LangOptEn.Content" xml:space="preserve">
+    <value>English</value>
+  </data>
+  <data name="Lang_Changed" xml:space="preserve">
+    <value>Language changed. Restart the app to apply.</value>
+  </data>
+</root>

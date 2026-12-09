@@ -50,32 +50,32 @@
 			SelectionChanged="MainNavView_SelectionChanged">
 
 			<NavigationView.MenuItems>
-				<NavigationViewItem x:Name="NavAppsItem" Content="Apps" Tag="Apps">
+				<NavigationViewItem x:Uid="NavApps" x:Name="NavAppsItem" Content="Apps" Tag="Apps">
 					<NavigationViewItem.Icon>
 						<FontIcon Glyph="&#xE71D;" />
 					</NavigationViewItem.Icon>
 				</NavigationViewItem>
-				<NavigationViewItem Content="Protection" Tag="Protection">
+				<NavigationViewItem x:Uid="NavProtection" Content="Protection" Tag="Protection">
 					<NavigationViewItem.Icon>
 						<FontIcon Glyph="&#xEA18;" />
 					</NavigationViewItem.Icon>
 				</NavigationViewItem>
-				<NavigationViewItem Content="USB Keys" Tag="UsbKeys">
+				<NavigationViewItem x:Uid="NavUsbKeys" Content="USB Keys" Tag="UsbKeys">
 					<NavigationViewItem.Icon>
 						<FontIcon Glyph="&#xE88E;" />
 					</NavigationViewItem.Icon>
 				</NavigationViewItem>
-				<NavigationViewItem Content="Password" Tag="Password">
+				<NavigationViewItem x:Uid="NavPassword" Content="Password" Tag="Password">
 					<NavigationViewItem.Icon>
 						<FontIcon Glyph="&#xE8D7;" />
 					</NavigationViewItem.Icon>
 				</NavigationViewItem>
-				<NavigationViewItem Content="Backup &amp; Logs" Tag="BackupLogs">
+				<NavigationViewItem x:Uid="NavBackupLogs" Content="Backup &amp; Logs" Tag="BackupLogs">
 					<NavigationViewItem.Icon>
 						<FontIcon Glyph="&#xE74E;" />
 					</NavigationViewItem.Icon>
 				</NavigationViewItem>
-				<NavigationViewItem Content="Audit Logs" Tag="Audit">
+				<NavigationViewItem x:Uid="NavAudit" Content="Audit Logs" Tag="Audit">
 					<NavigationViewItem.Icon>
 						<FontIcon Glyph="&#xE81C;" />
 					</NavigationViewItem.Icon>
@@ -83,7 +83,7 @@
 			</NavigationView.MenuItems>
 
 			<NavigationView.FooterMenuItems>
-				<NavigationViewItem x:Name="NavAboutItem" Content="About" Tag="About">
+				<NavigationViewItem x:Uid="NavAbout" x:Name="NavAboutItem" Content="About" Tag="About">
 					<NavigationViewItem.Icon>
 						<FontIcon Glyph="&#xE946;" />
 					</NavigationViewItem.Icon>
@@ -103,24 +103,24 @@
 
 				<ScrollViewer x:Name="ContentScrollViewer" Grid.Row="1" Padding="28,16,28,28">
 					<StackPanel MaxWidth="760" HorizontalAlignment="Stretch" Spacing="16">
-						<TextBlock x:Name="PageTitleText" Text="Apps" Style="{ThemeResource TitleTextBlockStyle}" FontWeight="SemiBold" Margin="0,0,0,4" />
+						<TextBlock x:Uid="PageTitle" x:Name="PageTitleText" Text="Apps" Style="{ThemeResource TitleTextBlockStyle}" FontWeight="SemiBold" Margin="0,0,0,4" />
 
 						<!-- Apps Page -->
 						<StackPanel x:Name="AppsPage" Spacing="16" Visibility="Visible">
 							<StackPanel Spacing="12" Background="{ThemeResource CardBackgroundFillColorDefaultBrush}" Padding="20" CornerRadius="8" BorderThickness="1" BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}">
-								<TextBlock Text="Add Application" Style="{ThemeResource BodyStrongTextBlockStyle}" />
+								<TextBlock x:Uid="AppsAddTitle" Text="Add Application" Style="{ThemeResource BodyStrongTextBlockStyle}" />
 								<Grid ColumnSpacing="8">
 									<Grid.ColumnDefinitions>
 										<ColumnDefinition Width="*" />
 										<ColumnDefinition Width="*" />
 									</Grid.ColumnDefinitions>
-									<Button x:Name="SelectStartMenuButton" Grid.Column="0" Content="Select from Start Menu..." Click="SelectStartMenu_Click" HorizontalAlignment="Stretch" />
-									<Button x:Name="BrowseAppButton" Grid.Column="1" Content="Browse &amp; Add Executable..." Click="BrowseApp_Click" HorizontalAlignment="Stretch" />
+									<Button x:Uid="BtnSelectStartMenu" x:Name="SelectStartMenuButton" Grid.Column="0" Content="Select from Start Menu..." Click="SelectStartMenu_Click" HorizontalAlignment="Stretch" />
+									<Button x:Uid="BtnBrowseApp" x:Name="BrowseAppButton" Grid.Column="1" Content="Browse &amp; Add Executable..." Click="BrowseApp_Click" HorizontalAlignment="Stretch" />
 								</Grid>
 							</StackPanel>
 
 							<StackPanel Spacing="12" Background="{ThemeResource CardBackgroundFillColorDefaultBrush}" Padding="20" CornerRadius="8" BorderThickness="1" BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}">
-								<TextBlock Text="Blocked Executables" Style="{ThemeResource BodyStrongTextBlockStyle}" />
+								<TextBlock x:Uid="AppsBlockedTitle" Text="Blocked Executables" Style="{ThemeResource BodyStrongTextBlockStyle}" />
 								<ListView x:Name="AppsListView" BorderThickness="1" BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}" CornerRadius="8" MinHeight="60" MaxHeight="300" HorizontalAlignment="Stretch">
 									<ListView.ItemTemplate>
 										<DataTemplate>
@@ -132,7 +132,7 @@
 												</Grid.ColumnDefinitions>
 												<TextBlock FontSize="14" Text="{Binding Name}" VerticalAlignment="Center"/>
 												<ToggleSwitch Grid.Column="1" MinWidth="0" HorizontalAlignment="Right" IsOn="{Binding IsEnabled, Mode=TwoWay}" Margin="0,0,12,0" OffContent="" OnContent="" VerticalAlignment="Center"/>
-												<Button Background="Transparent" Click="RemoveApp_Click" Grid.Column="2" Padding="4" Tag="{Binding}" ToolTipService.ToolTip="Remove App" VerticalAlignment="Center">
+												<Button x:Uid="BtnRemoveApp" Background="Transparent" Click="RemoveApp_Click" Grid.Column="2" Padding="4" Tag="{Binding}" ToolTipService.ToolTip="Remove App" VerticalAlignment="Center">
 													<FontIcon FontSize="16" Glyph="&#xE74D;"/>
 												</Button>
 											</Grid>
@@ -145,7 +145,7 @@
 									<Border BorderThickness="0,1,0,0" BorderBrush="{ThemeResource DividerStrokeColorDefaultBrush}" Margin="0,0,0,12" />
 									<StackPanel Orientation="Horizontal" Spacing="8" Margin="0,0,0,8">
 										<FontIcon Glyph="&#xEA18;" Foreground="Orange" FontSize="14"/>
-										<TextBlock Text="System Hardening Tools (Managed)" FontWeight="SemiBold" Foreground="Orange"/>
+										<TextBlock x:Uid="SystemToolsTitle" Text="System Hardening Tools (Managed)" FontWeight="SemiBold" Foreground="Orange"/>
 									</StackPanel>
 									<ListView ItemsSource="{x:Bind SystemAppsList}" SelectionMode="None" BorderThickness="1" BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}" CornerRadius="8" Height="160" HorizontalAlignment="Stretch">
 										<ListView.ItemTemplate>
@@ -158,7 +158,7 @@
 									</ListView>
 								</StackPanel>
 
-								<Button Content="Save Configuration" Style="{ThemeResource AccentButtonStyle}" Click="SaveApps_Click" HorizontalAlignment="Right" MinWidth="180"/>
+								<Button x:Uid="BtnSaveApps" Content="Save Configuration" Style="{ThemeResource AccentButtonStyle}" Click="SaveApps_Click" HorizontalAlignment="Right" MinWidth="180"/>
 							</StackPanel>
 						</StackPanel>
 
@@ -171,15 +171,15 @@
 										<ColumnDefinition Width="Auto" />
 									</Grid.ColumnDefinitions>
 									<StackPanel Grid.Column="0" VerticalAlignment="Center" Spacing="2">
-										<TextBlock Text="Master Protection Switch" Style="{ThemeResource BodyStrongTextBlockStyle}" />
-										<TextBlock Text="Arm or disarm all configured application locks globally." FontSize="12" Foreground="{ThemeResource TextFillColorSecondaryBrush}" TextWrapping="Wrap" />
+										<TextBlock x:Uid="ProtMasterTitle" Text="Master Protection Switch" Style="{ThemeResource BodyStrongTextBlockStyle}" />
+										<TextBlock x:Uid="ProtMasterDesc" Text="Arm or disarm all configured application locks globally." FontSize="12" Foreground="{ThemeResource TextFillColorSecondaryBrush}" TextWrapping="Wrap" />
 									</StackPanel>
-									<ToggleSwitch x:Name="DeactivateSwitch" Grid.Column="1" OnContent="Active" OffContent="Disabled" IsOn="True" Toggled="DeactivateSwitch_Toggled" MinWidth="0" VerticalAlignment="Center" />
+									<ToggleSwitch x:Uid="SwitchMaster" x:Name="DeactivateSwitch" Grid.Column="1" OnContent="Active" OffContent="Disabled" IsOn="True" Toggled="DeactivateSwitch_Toggled" MinWidth="0" VerticalAlignment="Center" />
 								</Grid>
 
 								<StackPanel x:Name="TimedPauseContainer" Spacing="8" Margin="0,4,0,0">
 									<Border BorderThickness="0,1,0,0" BorderBrush="{ThemeResource DividerStrokeColorDefaultBrush}" Margin="0,0,0,4" />
-									<TextBlock Text="Temporary Pause (Auto-Rearm)" FontSize="12" FontWeight="SemiBold" Foreground="{ThemeResource TextFillColorSecondaryBrush}" />
+									<TextBlock x:Uid="ProtPauseTitle" Text="Temporary Pause (Auto-Rearm)" FontSize="12" FontWeight="SemiBold" Foreground="{ThemeResource TextFillColorSecondaryBrush}" />
 									<Grid ColumnSpacing="8">
 										<Grid.ColumnDefinitions>
 											<ColumnDefinition Width="*" />
@@ -187,10 +187,10 @@
 											<ColumnDefinition Width="*" />
 											<ColumnDefinition Width="*" />
 										</Grid.ColumnDefinitions>
-										<Button Grid.Column="0" Content="5m" Tag="5" Click="PauseProtection_Click" HorizontalAlignment="Stretch" />
-										<Button Grid.Column="1" Content="15m" Tag="15" Click="PauseProtection_Click" HorizontalAlignment="Stretch" />
-										<Button Grid.Column="2" Content="30m" Tag="30" Click="PauseProtection_Click" HorizontalAlignment="Stretch" />
-										<Button Grid.Column="3" Content="60m" Tag="60" Click="PauseProtection_Click" HorizontalAlignment="Stretch" />
+										<Button x:Uid="BtnPause5" Grid.Column="0" Content="5m" Tag="5" Click="PauseProtection_Click" HorizontalAlignment="Stretch" />
+										<Button x:Uid="BtnPause15" Grid.Column="1" Content="15m" Tag="15" Click="PauseProtection_Click" HorizontalAlignment="Stretch" />
+										<Button x:Uid="BtnPause30" Grid.Column="2" Content="30m" Tag="30" Click="PauseProtection_Click" HorizontalAlignment="Stretch" />
+										<Button x:Uid="BtnPause60" Grid.Column="3" Content="60m" Tag="60" Click="PauseProtection_Click" HorizontalAlignment="Stretch" />
 									</Grid>
 
 									<Grid x:Name="PauseStatusPanel" Visibility="Collapsed" Margin="0,4,0,0" ColumnSpacing="12">
@@ -199,7 +199,7 @@
 											<ColumnDefinition Width="Auto" />
 										</Grid.ColumnDefinitions>
 										<TextBlock x:Name="PauseStatusText" Grid.Column="0" FontSize="12" Foreground="Orange" TextWrapping="Wrap" VerticalAlignment="Center" />
-										<Button Grid.Column="1" Content="Resume Now" Style="{ThemeResource AccentButtonStyle}" Click="ResumeProtection_Click" />
+										<Button x:Uid="BtnResumeNow" Grid.Column="1" Content="Resume Now" Style="{ThemeResource AccentButtonStyle}" Click="ResumeProtection_Click" />
 									</Grid>
 								</StackPanel>
 							</StackPanel>
@@ -211,18 +211,18 @@
 										<ColumnDefinition Width="Auto" />
 									</Grid.ColumnDefinitions>
 									<StackPanel Grid.Column="0" VerticalAlignment="Center" Spacing="2">
-										<TextBlock Text="System Hardening" Style="{ThemeResource BodyStrongTextBlockStyle}" />
-										<TextBlock Text="Lock OS management tools (Task Manager, Registry Editor, Terminals, MMC)." FontSize="12" Foreground="{ThemeResource TextFillColorSecondaryBrush}" TextWrapping="Wrap" />
+										<TextBlock x:Uid="ProtHardeningTitle" Text="System Hardening" Style="{ThemeResource BodyStrongTextBlockStyle}" />
+										<TextBlock x:Uid="ProtHardeningDesc" Text="Lock OS management tools (Task Manager, Registry Editor, Terminals, MMC)." FontSize="12" Foreground="{ThemeResource TextFillColorSecondaryBrush}" TextWrapping="Wrap" />
 									</StackPanel>
-									<ToggleSwitch x:Name="HardeningSwitch" Grid.Column="1" OnContent="Enabled" OffContent="Disabled" Toggled="HardeningSwitch_Toggled" MinWidth="0" VerticalAlignment="Center" />
+									<ToggleSwitch x:Uid="SwitchHardening" x:Name="HardeningSwitch" Grid.Column="1" OnContent="Enabled" OffContent="Disabled" Toggled="HardeningSwitch_Toggled" MinWidth="0" VerticalAlignment="Center" />
 								</Grid>
 							</StackPanel>
 
 							<StackPanel Spacing="14" Background="{ThemeResource CardBackgroundFillColorDefaultBrush}" Padding="20" CornerRadius="8" BorderThickness="1" BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}">
-								<TextBlock Text="Unlock &amp; Scanning Behavior" Style="{ThemeResource BodyStrongTextBlockStyle}" />
-								<RadioButtons x:Name="UnlockModeRadioButtons" Header="Unlock Mode" MaxColumns="2">
-									<RadioButton Content="App Specific" Tag="AppSpecific" />
-									<RadioButton Content="Global (Unlock All)" Tag="Global" />
+								<TextBlock x:Uid="ProtBehaviorTitle" Text="Unlock &amp; Scanning Behavior" Style="{ThemeResource BodyStrongTextBlockStyle}" />
+								<RadioButtons x:Uid="UnlockModeRadio" x:Name="UnlockModeRadioButtons" Header="Unlock Mode" MaxColumns="2">
+									<RadioButton x:Uid="RbAppSpecific" Content="App Specific" Tag="AppSpecific" />
+									<RadioButton x:Uid="RbGlobal" Content="Global (Unlock All)" Tag="Global" />
 								</RadioButtons>
 
 								<Grid ColumnSpacing="16">
@@ -230,20 +230,20 @@
 										<ColumnDefinition Width="*" />
 										<ColumnDefinition Width="*" />
 									</Grid.ColumnDefinitions>
-									<NumberBox x:Name="TimeoutNumberBox" Grid.Column="0" Header="Timeout Duration (Minutes)" Minimum="0" Maximum="1440" Value="5" SpinButtonPlacementMode="Inline" HorizontalAlignment="Stretch" />
-									<NumberBox x:Name="PollingIntervalBox" Grid.Column="1" Header="Process Scanning Interval (ms)" Value="300" Minimum="50" Maximum="2000" SpinButtonPlacementMode="Inline" HorizontalAlignment="Stretch" ToolTipService.ToolTip="Lower values lock apps faster but use more CPU." />
+									<NumberBox x:Uid="TimeoutBox" x:Name="TimeoutNumberBox" Grid.Column="0" Header="Timeout Duration (Minutes)" Minimum="0" Maximum="1440" Value="5" SpinButtonPlacementMode="Inline" HorizontalAlignment="Stretch" />
+									<NumberBox x:Uid="PollingBox" x:Name="PollingIntervalBox" Grid.Column="1" Header="Process Scanning Interval (ms)" Value="300" Minimum="50" Maximum="2000" SpinButtonPlacementMode="Inline" HorizontalAlignment="Stretch" ToolTipService.ToolTip="Lower values lock apps faster but use more CPU." />
 								</Grid>
 
-								<Button Content="Save Settings" Style="{ThemeResource AccentButtonStyle}" Click="SaveSettings_Click" HorizontalAlignment="Right" MinWidth="160" />
+								<Button x:Uid="BtnSaveSettings" Content="Save Settings" Style="{ThemeResource AccentButtonStyle}" Click="SaveSettings_Click" HorizontalAlignment="Right" MinWidth="160" />
 							</StackPanel>
 						</StackPanel>
 
 						<!-- USB Keys Page -->
 						<StackPanel x:Name="UsbKeysPage" Spacing="16" Visibility="Collapsed">
 							<StackPanel Spacing="12" Background="{ThemeResource CardBackgroundFillColorDefaultBrush}" Padding="20" CornerRadius="8" BorderThickness="1" BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}">
-								<TextBlock Text="Hardware USB Key" Style="{ThemeResource BodyStrongTextBlockStyle}" />
-								<TextBlock Text="Plug in a registered USB drive to bypass password prompts. Removing it immediately resets all unlock caches." TextWrapping="Wrap" FontSize="12" Foreground="{ThemeResource TextFillColorSecondaryBrush}" />
-								<TextBlock x:Name="UsbStatusText" Text="No registered USB key connected." FontSize="12" Foreground="{ThemeResource TextFillColorSecondaryBrush}" TextWrapping="Wrap" />
+								<TextBlock x:Uid="UsbTitle" Text="Hardware USB Key" Style="{ThemeResource BodyStrongTextBlockStyle}" />
+								<TextBlock x:Uid="UsbDesc" Text="Plug in a registered USB drive to bypass password prompts. Removing it immediately resets all unlock caches." TextWrapping="Wrap" FontSize="12" Foreground="{ThemeResource TextFillColorSecondaryBrush}" />
+								<TextBlock x:Uid="UsbStatus" x:Name="UsbStatusText" Text="No registered USB key connected." FontSize="12" Foreground="{ThemeResource TextFillColorSecondaryBrush}" TextWrapping="Wrap" />
 
 								<ListView x:Name="UsbKeysListView" ItemsSource="{x:Bind UsbKeysList}" SelectionMode="None" BorderThickness="1" BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}" CornerRadius="8" MaxHeight="260" HorizontalAlignment="Stretch" Visibility="Collapsed">
 									<ListView.ItemTemplate>
@@ -257,7 +257,7 @@
 													<TextBlock Text="{x:Bind Label}" FontWeight="SemiBold" FontSize="13" TextTrimming="CharacterEllipsis" />
 													<TextBlock Text="{x:Bind VolumeGuid}" FontSize="11" Foreground="{ThemeResource TextFillColorSecondaryBrush}" TextTrimming="CharacterEllipsis" />
 												</StackPanel>
-												<Button Grid.Column="1" Background="Transparent" Click="RemoveUsbKey_Click" Tag="{x:Bind}" ToolTipService.ToolTip="Revoke USB Key" VerticalAlignment="Center" Padding="4">
+												<Button x:Uid="BtnRevokeUsbKey" Grid.Column="1" Background="Transparent" Click="RemoveUsbKey_Click" Tag="{x:Bind}" ToolTipService.ToolTip="Revoke USB Key" VerticalAlignment="Center" Padding="4">
 													<FontIcon FontSize="14" Glyph="&#xE74D;" />
 												</Button>
 											</Grid>
@@ -266,8 +266,8 @@
 								</ListView>
 
 								<StackPanel Orientation="Horizontal" Spacing="8" HorizontalAlignment="Right">
-									<Button Content="Refresh" Click="RefreshUsbStatus_Click" />
-									<Button Content="Register USB Drive..." Style="{ThemeResource AccentButtonStyle}" Click="RegisterUsbKey_Click" />
+									<Button x:Uid="BtnUsbRefresh" Content="Refresh" Click="RefreshUsbStatus_Click" />
+									<Button x:Uid="BtnRegisterUsb" Content="Register USB Drive..." Style="{ThemeResource AccentButtonStyle}" Click="RegisterUsbKey_Click" />
 								</StackPanel>
 							</StackPanel>
 						</StackPanel>
@@ -275,12 +275,12 @@
 						<!-- Password Page -->
 						<StackPanel x:Name="PasswordPage" Spacing="16" Visibility="Collapsed">
 							<StackPanel Spacing="12" Background="{ThemeResource CardBackgroundFillColorDefaultBrush}" Padding="20" CornerRadius="8" BorderThickness="1" BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}">
-								<TextBlock Text="Change Password" Style="{ThemeResource BodyStrongTextBlockStyle}" />
-								<PasswordBox x:Name="OldPasswordBox" Header="Current Password" MaxWidth="420" HorizontalAlignment="Left" Width="420" />
-								<PasswordBox x:Name="NewPasswordBox" Header="New Password" MaxWidth="420" HorizontalAlignment="Left" Width="420" />
-								<PasswordBox x:Name="ConfirmPasswordBox" Header="Confirm New Password" MaxWidth="420" HorizontalAlignment="Left" Width="420" />
+								<TextBlock x:Uid="PwdChangeTitle" Text="Change Password" Style="{ThemeResource BodyStrongTextBlockStyle}" />
+								<PasswordBox x:Uid="PwdOld" x:Name="OldPasswordBox" Header="Current Password" MaxWidth="420" HorizontalAlignment="Left" Width="420" />
+								<PasswordBox x:Uid="PwdNew" x:Name="NewPasswordBox" Header="New Password" MaxWidth="420" HorizontalAlignment="Left" Width="420" />
+								<PasswordBox x:Uid="PwdConfirm" x:Name="ConfirmPasswordBox" Header="Confirm New Password" MaxWidth="420" HorizontalAlignment="Left" Width="420" />
 
-								<Button Content="Update Password" Style="{ThemeResource AccentButtonStyle}" Click="UpdatePassword_Click" Margin="0,4,0,0" HorizontalAlignment="Left" MinWidth="160"/>
+								<Button x:Uid="BtnUpdatePassword" Content="Update Password" Style="{ThemeResource AccentButtonStyle}" Click="UpdatePassword_Click" Margin="0,4,0,0" HorizontalAlignment="Left" MinWidth="160"/>
 							</StackPanel>
 
 							<StackPanel Spacing="12" Background="{ThemeResource CardBackgroundFillColorDefaultBrush}" Padding="20" CornerRadius="8" BorderThickness="1" BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}">
@@ -290,10 +290,10 @@
 										<ColumnDefinition Width="Auto" />
 									</Grid.ColumnDefinitions>
 									<StackPanel Grid.Column="0" VerticalAlignment="Center" Spacing="2">
-										<TextBlock Text="Recovery Key Backup" Style="{ThemeResource BodyStrongTextBlockStyle}" />
-										<TextBlock Text="View your locally encrypted offline recovery code after confirming your Master Password." FontSize="12" Foreground="{ThemeResource TextFillColorSecondaryBrush}" TextWrapping="Wrap" />
+										<TextBlock x:Uid="PwdRecoveryTitle" Text="Recovery Key Backup" Style="{ThemeResource BodyStrongTextBlockStyle}" />
+										<TextBlock x:Uid="PwdRecoveryDesc" Text="View your locally encrypted offline recovery code after confirming your Master Password." FontSize="12" Foreground="{ThemeResource TextFillColorSecondaryBrush}" TextWrapping="Wrap" />
 									</StackPanel>
-									<Button Grid.Column="1" Content="View Recovery Key" Click="ViewRecovery_Click" VerticalAlignment="Center" />
+									<Button x:Uid="BtnViewRecovery" Grid.Column="1" Content="View Recovery Key" Click="ViewRecovery_Click" VerticalAlignment="Center" />
 								</Grid>
 							</StackPanel>
 						</StackPanel>
@@ -301,11 +301,11 @@
 						<!-- Backup & Logs Page -->
 						<StackPanel x:Name="BackupLogsPage" Spacing="16" Visibility="Collapsed">
 							<StackPanel Spacing="12" Background="{ThemeResource CardBackgroundFillColorDefaultBrush}" Padding="20" CornerRadius="8" BorderThickness="1" BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}">
-								<TextBlock Text="Configuration Backup" Style="{ThemeResource BodyStrongTextBlockStyle}" />
-								<TextBlock Text="Export or import protected apps, trusted exceptions, and general settings as JSON. Passwords, recovery keys, and USB keys are not included." TextWrapping="Wrap" FontSize="12" Foreground="{ThemeResource TextFillColorSecondaryBrush}" />
+								<TextBlock x:Uid="BackupTitle" Text="Configuration Backup" Style="{ThemeResource BodyStrongTextBlockStyle}" />
+								<TextBlock x:Uid="BackupDesc" Text="Export or import protected apps, trusted exceptions, and general settings as JSON. Passwords, recovery keys, and USB keys are not included." TextWrapping="Wrap" FontSize="12" Foreground="{ThemeResource TextFillColorSecondaryBrush}" />
 								<StackPanel Orientation="Horizontal" Spacing="8">
-									<Button Content="Export JSON..." Click="ExportConfig_Click" MinWidth="140" />
-									<Button Content="Import JSON..." Click="ImportConfig_Click" MinWidth="140" />
+									<Button x:Uid="BtnExportJson" Content="Export JSON..." Click="ExportConfig_Click" MinWidth="140" />
+									<Button x:Uid="BtnImportJson" Content="Import JSON..." Click="ImportConfig_Click" MinWidth="140" />
 								</StackPanel>
 							</StackPanel>
 
@@ -316,10 +316,10 @@
 										<ColumnDefinition Width="Auto" />
 									</Grid.ColumnDefinitions>
 									<StackPanel Grid.Column="0" VerticalAlignment="Center" Spacing="2">
-										<TextBlock Text="File Activity Logging" Style="{ThemeResource BodyStrongTextBlockStyle}" />
-										<TextBlock Text="Write killed processes and unlock events to daily text log files." FontSize="12" Foreground="{ThemeResource TextFillColorSecondaryBrush}" TextWrapping="Wrap" />
+										<TextBlock x:Uid="LogTitle" Text="File Activity Logging" Style="{ThemeResource BodyStrongTextBlockStyle}" />
+										<TextBlock x:Uid="LogDesc" Text="Write killed processes and unlock events to daily text log files." FontSize="12" Foreground="{ThemeResource TextFillColorSecondaryBrush}" TextWrapping="Wrap" />
 									</StackPanel>
-									<ToggleSwitch x:Name="EnableLoggingSwitch" Grid.Column="1" OnContent="Enabled" OffContent="Disabled" IsOn="True" Toggled="EnableLoggingSwitch_Toggled" MinWidth="0" VerticalAlignment="Center" />
+									<ToggleSwitch x:Uid="SwitchLogging" x:Name="EnableLoggingSwitch" Grid.Column="1" OnContent="Enabled" OffContent="Disabled" IsOn="True" Toggled="EnableLoggingSwitch_Toggled" MinWidth="0" VerticalAlignment="Center" />
 								</Grid>
 							</StackPanel>
 						</StackPanel>
@@ -327,9 +327,9 @@
 						<!-- Audit Page -->
 						<StackPanel x:Name="AuditPage" Spacing="16" Visibility="Collapsed">
 							<StackPanel Spacing="12" Background="{ThemeResource CardBackgroundFillColorDefaultBrush}" Padding="20" CornerRadius="8" BorderThickness="1" BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}">
-								<TextBlock Text="Trusted Exceptions" Style="{ThemeResource BodyStrongTextBlockStyle}" />
+								<TextBlock x:Uid="AuditTrustedTitle" Text="Trusted Exceptions" Style="{ThemeResource BodyStrongTextBlockStyle}" />
 
-								<TextBlock Text="Trusted Parents" FontSize="12" FontWeight="SemiBold" Foreground="{ThemeResource TextFillColorSecondaryBrush}"/>
+								<TextBlock x:Uid="AuditTrustedParents" Text="Trusted Parents" FontSize="12" FontWeight="SemiBold" Foreground="{ThemeResource TextFillColorSecondaryBrush}"/>
 								<ListView ItemsSource="{x:Bind TrustedParentsList}" BorderThickness="1" BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}" CornerRadius="8" MaxHeight="160" HorizontalAlignment="Stretch">
 									<ListView.ItemTemplate>
 										<DataTemplate>
@@ -339,7 +339,7 @@
 													<ColumnDefinition Width="Auto"/>
 												</Grid.ColumnDefinitions>
 												<TextBlock Text="{Binding}" VerticalAlignment="Center" TextWrapping="Wrap"/>
-												<Button Grid.Column="1" Background="Transparent" Click="UntrustParent_Click" Tag="{Binding}" ToolTipService.ToolTip="Remove Trust" VerticalAlignment="Center">
+												<Button x:Uid="BtnUntrustParent" Grid.Column="1" Background="Transparent" Click="UntrustParent_Click" Tag="{Binding}" ToolTipService.ToolTip="Remove Trust" VerticalAlignment="Center">
 													<FontIcon FontSize="14" Glyph="&#xE74D;"/>
 												</Button>
 											</Grid>
@@ -347,7 +347,7 @@
 									</ListView.ItemTemplate>
 								</ListView>
 
-								<TextBlock Text="Trusted Commands" FontSize="12" FontWeight="SemiBold" Foreground="{ThemeResource TextFillColorSecondaryBrush}" Margin="0,8,0,0"/>
+								<TextBlock x:Uid="AuditTrustedCommands" Text="Trusted Commands" FontSize="12" FontWeight="SemiBold" Foreground="{ThemeResource TextFillColorSecondaryBrush}" Margin="0,8,0,0"/>
 								<ListView ItemsSource="{x:Bind TrustedCommandsList}" BorderThickness="1" BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}" CornerRadius="8" MaxHeight="240" HorizontalAlignment="Stretch">
 									<ListView.ItemTemplate>
 										<DataTemplate x:DataType="core:TrustedCommandRule">
@@ -361,10 +361,10 @@
 													<TextBlock Text="{x:Bind ParentProcess}" FontWeight="SemiBold" FontSize="12"/>
 													<TextBlock Text="{x:Bind CommandSnippet}" TextWrapping="Wrap" FontSize="11" Foreground="{ThemeResource TextFillColorSecondaryBrush}"/>
 												</StackPanel>
-												<Button Grid.Column="1" Background="Transparent" Click="EditCommand_Click" Tag="{x:Bind}" ToolTipService.ToolTip="Edit Trust Rule" VerticalAlignment="Center">
+												<Button x:Uid="BtnEditCommand" Grid.Column="1" Background="Transparent" Click="EditCommand_Click" Tag="{x:Bind}" ToolTipService.ToolTip="Edit Trust Rule" VerticalAlignment="Center">
 													<FontIcon FontSize="14" Glyph="&#xE70F;"/>
 												</Button>
-												<Button Grid.Column="2" Background="Transparent" Click="UntrustCommand_Click" Tag="{x:Bind}" ToolTipService.ToolTip="Remove Trust" VerticalAlignment="Center">
+												<Button x:Uid="BtnUntrustCommand" Grid.Column="2" Background="Transparent" Click="UntrustCommand_Click" Tag="{x:Bind}" ToolTipService.ToolTip="Remove Trust" VerticalAlignment="Center">
 													<FontIcon FontSize="14" Glyph="&#xE74D;"/>
 												</Button>
 											</Grid>
@@ -375,10 +375,10 @@
 
 							<StackPanel Spacing="12" Background="{ThemeResource CardBackgroundFillColorDefaultBrush}" Padding="20" CornerRadius="8" BorderThickness="1" BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}">
 								<Grid>
-									<TextBlock Text="Blocked Ghost Processes" Style="{ThemeResource BodyStrongTextBlockStyle}" VerticalAlignment="Center" />
+									<TextBlock x:Uid="AuditGhostTitle" Text="Blocked Ghost Processes" Style="{ThemeResource BodyStrongTextBlockStyle}" VerticalAlignment="Center" />
 									<StackPanel Orientation="Horizontal" Spacing="8" HorizontalAlignment="Right">
-										<Button Content="Clear All" Click="ClearAuditLogs_Click" />
-										<Button Content="Refresh" Click="RefreshAuditLogs_Click" Style="{ThemeResource AccentButtonStyle}" />
+										<Button x:Uid="BtnClearAudit" Content="Clear All" Click="ClearAuditLogs_Click" />
+										<Button x:Uid="BtnRefreshAudit" Content="Refresh" Click="RefreshAuditLogs_Click" Style="{ThemeResource AccentButtonStyle}" />
 									</StackPanel>
 								</Grid>
 
@@ -390,19 +390,19 @@
 												<TextBlock Text="{x:Bind AppKey}" FontWeight="SemiBold" />
 
 												<StackPanel Orientation="Horizontal" Spacing="8">
-													<TextBlock Text="Parent:" FontWeight="SemiBold" FontSize="12"/>
+													<TextBlock x:Uid="AuditParentLabel" Text="Parent:" FontWeight="SemiBold" FontSize="12"/>
 													<TextBlock Text="{x:Bind ParentProcess}" FontSize="12" TextWrapping="Wrap" />
 												</StackPanel>
 
 												<StackPanel Orientation="Horizontal" Spacing="8">
-													<TextBlock Text="CmdLine:" FontWeight="SemiBold" FontSize="12"/>
+													<TextBlock x:Uid="AuditCmdLabel" Text="CmdLine:" FontWeight="SemiBold" FontSize="12"/>
 													<TextBlock Text="{x:Bind CommandLine}" FontSize="12" TextWrapping="Wrap" />
 												</StackPanel>
 
 												<StackPanel Orientation="Horizontal" Spacing="8" Margin="0,8,0,0">
-													<Button Content="Trust Parent" Tag="{x:Bind ParentProcess}" Click="TrustParent_Click" FontSize="12" Padding="8,4" />
-													<Button Content="Trust Command" Tag="{x:Bind}" Click="TrustCommand_Click" FontSize="12" Padding="8,4" Style="{ThemeResource AccentButtonStyle}" />
-													<Button Content="Ignore" Tag="{x:Bind}" Click="IgnoreLog_Click" FontSize="12" Padding="8,4" Background="Transparent" ToolTipService.ToolTip="Remove this log entry" />
+													<Button x:Uid="BtnTrustParent" Content="Trust Parent" Tag="{x:Bind ParentProcess}" Click="TrustParent_Click" FontSize="12" Padding="8,4" />
+													<Button x:Uid="BtnTrustCommand" Content="Trust Command" Tag="{x:Bind}" Click="TrustCommand_Click" FontSize="12" Padding="8,4" Style="{ThemeResource AccentButtonStyle}" />
+													<Button x:Uid="BtnIgnoreLog" Content="Ignore" Tag="{x:Bind}" Click="IgnoreLog_Click" FontSize="12" Padding="8,4" Background="Transparent" ToolTipService.ToolTip="Remove this log entry" />
 												</StackPanel>
 											</StackPanel>
 										</DataTemplate>
@@ -425,11 +425,11 @@
 
 									<StackPanel Grid.Column="1" VerticalAlignment="Center" Spacing="2">
 										<TextBlock Text="SecureAppLocker" Style="{ThemeResource SubtitleTextBlockStyle}" FontWeight="SemiBold" />
-										<TextBlock x:Name="AboutVersionText" Text="Version 1.2.0" FontSize="13" Foreground="{ThemeResource TextFillColorSecondaryBrush}" />
-										<TextBlock Text="System-level application locker for Windows by Osman Onur Koç" FontSize="12" Foreground="{ThemeResource TextFillColorSecondaryBrush}" TextWrapping="Wrap" Margin="0,2,0,0" />
+										<TextBlock x:Uid="AboutVersion" x:Name="AboutVersionText" Text="Version 1.2.0" FontSize="13" Foreground="{ThemeResource TextFillColorSecondaryBrush}" />
+										<TextBlock x:Uid="AboutDesc" Text="System-level application locker for Windows by Osman Onur Koç" FontSize="12" Foreground="{ThemeResource TextFillColorSecondaryBrush}" TextWrapping="Wrap" Margin="0,2,0,0" />
 									</StackPanel>
 
-									<Button x:Name="CopyVersionButton" Grid.Column="2" Content="Copy version" Click="CopyVersion_Click" VerticalAlignment="Center" />
+									<Button x:Uid="BtnCopyVersion" x:Name="CopyVersionButton" Grid.Column="2" Content="Copy version" Click="CopyVersion_Click" VerticalAlignment="Center" />
 								</Grid>
 							</StackPanel>
 
@@ -441,32 +441,52 @@
 									</Grid.ColumnDefinitions>
 
 									<StackPanel Grid.Column="0" VerticalAlignment="Center" Spacing="2">
-										<TextBlock Text="Updates" Style="{ThemeResource BodyStrongTextBlockStyle}" />
-										<TextBlock x:Name="UpdateStatusText" Text="Check GitHub for the latest release." FontSize="12" Foreground="{ThemeResource TextFillColorSecondaryBrush}" TextWrapping="Wrap" />
+										<TextBlock x:Uid="AboutUpdatesTitle" Text="Updates" Style="{ThemeResource BodyStrongTextBlockStyle}" />
+										<TextBlock x:Uid="UpdateStatus" x:Name="UpdateStatusText" Text="Check GitHub for the latest release." FontSize="12" Foreground="{ThemeResource TextFillColorSecondaryBrush}" TextWrapping="Wrap" />
 									</StackPanel>
 
 									<StackPanel Grid.Column="1" Orientation="Horizontal" Spacing="8" VerticalAlignment="Center">
 										<ProgressRing x:Name="UpdateProgressRing" Width="18" Height="18" IsActive="False" Visibility="Collapsed" VerticalAlignment="Center" />
-										<Button x:Name="DownloadUpdateButton" Content="Download on GitHub" Style="{ThemeResource AccentButtonStyle}" Click="DownloadUpdate_Click" Visibility="Collapsed" />
-										<Button x:Name="CheckUpdatesButton" Content="Check for Updates" Click="CheckUpdates_Click" />
+										<Button x:Uid="BtnDownloadUpdate" x:Name="DownloadUpdateButton" Content="Download on GitHub" Style="{ThemeResource AccentButtonStyle}" Click="DownloadUpdate_Click" Visibility="Collapsed" />
+										<Button x:Uid="BtnCheckUpdates" x:Name="CheckUpdatesButton" Content="Check for Updates" Click="CheckUpdates_Click" />
 									</StackPanel>
 								</Grid>
 							</StackPanel>
 
+							<StackPanel Spacing="12" Background="{ThemeResource CardBackgroundFillColorDefaultBrush}" Padding="20" CornerRadius="8" BorderThickness="1" BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}">
+								<Grid ColumnSpacing="12">
+									<Grid.ColumnDefinitions>
+										<ColumnDefinition Width="*" />
+										<ColumnDefinition Width="Auto" />
+									</Grid.ColumnDefinitions>
+
+									<StackPanel Grid.Column="0" VerticalAlignment="Center" Spacing="2">
+										<TextBlock x:Uid="LangTitle" Text="Language" Style="{ThemeResource BodyStrongTextBlockStyle}" />
+										<TextBlock x:Uid="LangDesc" Text="Choose the interface language. Restart the app to apply." FontSize="12" Foreground="{ThemeResource TextFillColorSecondaryBrush}" TextWrapping="Wrap" />
+									</StackPanel>
+
+									<ComboBox x:Name="LanguageComboBox" Grid.Column="1" MinWidth="180" VerticalAlignment="Center" SelectionChanged="LanguageComboBox_SelectionChanged">
+										<ComboBoxItem x:Uid="LangOptSystem" Content="Follow system" Tag="auto" />
+										<ComboBoxItem x:Uid="LangOptZh" Content="简体中文" Tag="zh-CN" />
+										<ComboBoxItem x:Uid="LangOptEn" Content="English" Tag="en-US" />
+									</ComboBox>
+								</Grid>
+							</StackPanel>
+
 							<StackPanel Spacing="10" Background="{ThemeResource CardBackgroundFillColorDefaultBrush}" Padding="20" CornerRadius="8" BorderThickness="1" BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}">
-								<TextBlock Text="Links &amp; Resources" Style="{ThemeResource BodyStrongTextBlockStyle}" />
+								<TextBlock x:Uid="AboutLinksTitle" Text="Links &amp; Resources" Style="{ThemeResource BodyStrongTextBlockStyle}" />
 								<StackPanel Spacing="2">
-									<HyperlinkButton Content="GitHub Repository" NavigateUri="https://github.com/osmanonurkoc/SecureAppLocker" Padding="4,6" />
-									<HyperlinkButton Content="Releases &amp; Changelog" NavigateUri="https://github.com/osmanonurkoc/SecureAppLocker/releases" Padding="4,6" />
-									<HyperlinkButton Content="Report an Issue" NavigateUri="https://github.com/osmanonurkoc/SecureAppLocker/issues" Padding="4,6" />
-									<HyperlinkButton Content="Developer Website (osmanonurkoc.com)" NavigateUri="https://www.osmanonurkoc.com" Padding="4,6" />
+									<HyperlinkButton x:Uid="LinkRepo" Content="GitHub Repository" NavigateUri="https://github.com/osmanonurkoc/SecureAppLocker" Padding="4,6" />
+									<HyperlinkButton x:Uid="LinkReleases" Content="Releases &amp; Changelog" NavigateUri="https://github.com/osmanonurkoc/SecureAppLocker/releases" Padding="4,6" />
+									<HyperlinkButton x:Uid="LinkIssue" Content="Report an Issue" NavigateUri="https://github.com/osmanonurkoc/SecureAppLocker/issues" Padding="4,6" />
+									<HyperlinkButton x:Uid="LinkSite" Content="Developer Website (osmanonurkoc.com)" NavigateUri="https://www.osmanonurkoc.com" Padding="4,6" />
 								</StackPanel>
 							</StackPanel>
 
 							<StackPanel Spacing="8" Background="{ThemeResource CardBackgroundFillColorDefaultBrush}" Padding="20" CornerRadius="8" BorderThickness="1" BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}">
-								<TextBlock Text="License" Style="{ThemeResource BodyStrongTextBlockStyle}" />
-								<TextBlock Text="SecureAppLocker is open-source software released under the MIT License." FontSize="12" Foreground="{ThemeResource TextFillColorSecondaryBrush}" TextWrapping="Wrap" />
-								<HyperlinkButton Content="View MIT License on GitHub" NavigateUri="https://github.com/osmanonurkoc/SecureAppLocker/blob/main/LICENSE" Padding="4,4" />
+								<TextBlock x:Uid="AboutLicenseTitle" Text="License" Style="{ThemeResource BodyStrongTextBlockStyle}" />
+								<TextBlock x:Uid="AboutLicenseDesc" Text="SecureAppLocker is open-source software released under the MIT License." FontSize="12" Foreground="{ThemeResource TextFillColorSecondaryBrush}" TextWrapping="Wrap" />
+								<HyperlinkButton x:Uid="LinkLicense" Content="View MIT License on GitHub" NavigateUri="https://github.com/osmanonurkoc/SecureAppLocker/blob/main/LICENSE" Padding="4,4" />
 							</StackPanel>
 						</StackPanel>
 					</StackPanel>

@@ -15,7 +15,7 @@
 
 		<!-- Main Content Area -->
 		<StackPanel Grid.Row="0" Margin="24,24,24,0" Spacing="16">
-			<TextBlock Text="First, verify the master password." 
+			<TextBlock x:Uid="PromptTitle" Text="First, verify the master password." 
                        Style="{ThemeResource TitleTextBlockStyle}" 
                        FontSize="20" FontWeight="SemiBold"/>
 
@@ -39,12 +39,12 @@
 				<StackPanel Grid.Column="1" VerticalAlignment="Center" Spacing="8">
 					<TextBlock x:Name="AppPathText" Text="SecureAppLocker\target.exe" 
                                Style="{ThemeResource BodyTextBlockStyle}"/>
-					<TextBlock Text="Password" 
+					<TextBlock x:Uid="PromptPasswordLabel" Text="Password" 
                                Style="{ThemeResource CaptionTextBlockStyle}"/>
-					<PasswordBox x:Name="PasswordInput" 
+					<PasswordBox x:Uid="PasswordBoxInput" x:Name="PasswordInput" 
                                  PlaceholderText="Enter master password" 
                                  KeyDown="PasswordInput_KeyDown"/>
-					<CheckBox x:Name="RunAsAdminCheckBox" 
+					<CheckBox x:Uid="ChkRunAsAdmin" x:Name="RunAsAdminCheckBox" 
                               Content="Run as Administrator" 
                               Margin="0,2,0,0"/>
 				</StackPanel>
@@ -61,10 +61,10 @@
 					<ColumnDefinition Width="*" />
 				</Grid.ColumnDefinitions>
 
-				<Button x:Name="SubmitButton" Content="OK" Style="{ThemeResource AccentButtonStyle}" 
+				<Button x:Uid="BtnSubmit" x:Name="SubmitButton" Content="OK" Style="{ThemeResource AccentButtonStyle}" 
                         HorizontalAlignment="Stretch" Margin="0,0,4,0" Click="SubmitButton_Click"/>
 
-				<Button x:Name="CancelButton" Content="Cancel" 
+				<Button x:Uid="BtnCancel" x:Name="CancelButton" Content="Cancel" 
                         HorizontalAlignment="Stretch" Grid.Column="1" Margin="4,0,0,0" Click="CancelButton_Click"/>
 			</Grid>
 		</Border>

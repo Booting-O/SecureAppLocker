@@ -1,7 +1,7 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
-    <SupportedUICultures>en-US</SupportedUICultures>
-    <SatelliteResourceLanguages>en-US</SatelliteResourceLanguages>
+    <SupportedUICultures>en-US;zh-CN</SupportedUICultures>
+    <SatelliteResourceLanguages>en-US;zh-CN</SatelliteResourceLanguages>
     <OutputType>WinExe</OutputType>
     <TargetFramework>net10.0-windows10.0.19041.0</TargetFramework>
     <TargetPlatformMinVersion>10.0.17763.0</TargetPlatformMinVersion>

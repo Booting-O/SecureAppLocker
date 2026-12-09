@@ -19,8 +19,8 @@ namespace SecureAppLocker.Manager
 
     public static class UpdateChecker
     {
-        private const string LatestReleaseApiUrl = "https://api.github.com/repos/osmanonurkoc/SecureAppLocker/releases/latest";
-        private const string ReleasesFallbackUrl = "https://github.com/osmanonurkoc/SecureAppLocker/releases/latest";
+        private const string LatestReleaseApiUrl = "https://api.github.com/repos/Booting-O/SecureAppLocker/releases/latest";
+        private const string ReleasesFallbackUrl = "https://github.com/Booting-O/SecureAppLocker/releases/latest";
 
         private static readonly HttpClient _httpClient = new()
         {
@@ -44,7 +44,7 @@ namespace SecureAppLocker.Manager
                     {
                         Success = false,
                         CurrentVersion = normalizedCurrentText,
-                        ErrorMessage = $"Could not check for updates (HTTP {(int)response.StatusCode})."
+                        ErrorMessage = string.Format(Loc.T("Update_HttpFailed", "Could not check for updates (HTTP {0})."), (int)response.StatusCode)
                     };
                 }
 
@@ -68,7 +68,7 @@ namespace SecureAppLocker.Manager
                     {
                         Success = false,
                         CurrentVersion = normalizedCurrentText,
-                        ErrorMessage = "Failed to parse version information from GitHub."
+                        ErrorMessage = Loc.T("Update_ParseFailed", "Failed to parse version information from GitHub.")
                     };
                 }
 
@@ -87,7 +87,7 @@ namespace SecureAppLocker.Manager
                 {
                     Success = false,
                     CurrentVersion = normalizedCurrentText,
-                    ErrorMessage = "Update check timed out."
+                    ErrorMessage = Loc.T("Update_Timeout", "Update check timed out.")
                 };
             }
             catch (Exception)
@@ -96,7 +96,7 @@ namespace SecureAppLocker.Manager
                 {
                     Success = false,
                     CurrentVersion = normalizedCurrentText,
-                    ErrorMessage = "Unable to reach GitHub. Check your internet connection."
+                    ErrorMessage = Loc.T("Update_Unreachable", "Unable to reach GitHub. Check your internet connection.")
                 };
             }
         }

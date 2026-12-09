@@ -1,0 +1,748 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="NavApps.Content" xml:space="preserve">
+    <value>应用</value>
+  </data>
+  <data name="NavProtection.Content" xml:space="preserve">
+    <value>保护</value>
+  </data>
+  <data name="NavUsbKeys.Content" xml:space="preserve">
+    <value>USB 密钥</value>
+  </data>
+  <data name="NavPassword.Content" xml:space="preserve">
+    <value>密码</value>
+  </data>
+  <data name="NavBackupLogs.Content" xml:space="preserve">
+    <value>备份与日志</value>
+  </data>
+  <data name="NavAudit.Content" xml:space="preserve">
+    <value>审计日志</value>
+  </data>
+  <data name="NavAbout.Content" xml:space="preserve">
+    <value>关于</value>
+  </data>
+  <data name="PageTitle.Text" xml:space="preserve">
+    <value>应用</value>
+  </data>
+  <data name="AppsAddTitle.Text" xml:space="preserve">
+    <value>添加应用</value>
+  </data>
+  <data name="BtnSelectStartMenu.Content" xml:space="preserve">
+    <value>从开始菜单选择…</value>
+  </data>
+  <data name="BtnBrowseApp.Content" xml:space="preserve">
+    <value>浏览并添加可执行文件…</value>
+  </data>
+  <data name="AppsBlockedTitle.Text" xml:space="preserve">
+    <value>已拦截的可执行文件</value>
+  </data>
+  <data name="BtnRemoveApp.ToolTipService.ToolTip" xml:space="preserve">
+    <value>移除应用</value>
+  </data>
+  <data name="SystemToolsTitle.Text" xml:space="preserve">
+    <value>系统加固工具（已托管）</value>
+  </data>
+  <data name="BtnSaveApps.Content" xml:space="preserve">
+    <value>保存配置</value>
+  </data>
+  <data name="ProtMasterTitle.Text" xml:space="preserve">
+    <value>主保护开关</value>
+  </data>
+  <data name="ProtMasterDesc.Text" xml:space="preserve">
+    <value>全局启用或停用所有已配置的应用锁。</value>
+  </data>
+  <data name="SwitchMaster.OnContent" xml:space="preserve">
+    <value>已启用</value>
+  </data>
+  <data name="SwitchMaster.OffContent" xml:space="preserve">
+    <value>已停用</value>
+  </data>
+  <data name="ProtPauseTitle.Text" xml:space="preserve">
+    <value>临时暂停（自动恢复）</value>
+  </data>
+  <data name="BtnPause5.Content" xml:space="preserve">
+    <value>5 分钟</value>
+  </data>
+  <data name="BtnPause15.Content" xml:space="preserve">
+    <value>15 分钟</value>
+  </data>
+  <data name="BtnPause30.Content" xml:space="preserve">
+    <value>30 分钟</value>
+  </data>
+  <data name="BtnPause60.Content" xml:space="preserve">
+    <value>60 分钟</value>
+  </data>
+  <data name="BtnResumeNow.Content" xml:space="preserve">
+    <value>立即恢复</value>
+  </data>
+  <data name="ProtHardeningTitle.Text" xml:space="preserve">
+    <value>系统加固</value>
+  </data>
+  <data name="ProtHardeningDesc.Text" xml:space="preserve">
+    <value>锁定系统管理工具（任务管理器、注册表编辑器、终端、MMC）。</value>
+  </data>
+  <data name="SwitchHardening.OnContent" xml:space="preserve">
+    <value>已启用</value>
+  </data>
+  <data name="SwitchHardening.OffContent" xml:space="preserve">
+    <value>已停用</value>
+  </data>
+  <data name="ProtBehaviorTitle.Text" xml:space="preserve">
+    <value>解锁与扫描行为</value>
+  </data>
+  <data name="UnlockModeRadio.Header" xml:space="preserve">
+    <value>解锁模式</value>
+  </data>
+  <data name="RbAppSpecific.Content" xml:space="preserve">
+    <value>按应用解锁</value>
+  </data>
+  <data name="RbGlobal.Content" xml:space="preserve">
+    <value>全局解锁（解锁全部）</value>
+  </data>
+  <data name="TimeoutBox.Header" xml:space="preserve">
+    <value>解锁时长（分钟）</value>
+  </data>
+  <data name="PollingBox.Header" xml:space="preserve">
+    <value>进程扫描间隔（毫秒）</value>
+  </data>
+  <data name="PollingBox.ToolTipService.ToolTip" xml:space="preserve">
+    <value>数值越小锁定越快，但 CPU 占用更高。</value>
+  </data>
+  <data name="BtnSaveSettings.Content" xml:space="preserve">
+    <value>保存设置</value>
+  </data>
+  <data name="UsbTitle.Text" xml:space="preserve">
+    <value>硬件 USB 密钥</value>
+  </data>
+  <data name="UsbDesc.Text" xml:space="preserve">
+    <value>插入已注册的 U 盘即可跳过密码验证。拔出后会立即清空所有解锁缓存。</value>
+  </data>
+  <data name="UsbStatus.Text" xml:space="preserve">
+    <value>未连接已注册的 USB 密钥。</value>
+  </data>
+  <data name="BtnRevokeUsbKey.ToolTipService.ToolTip" xml:space="preserve">
+    <value>吊销 USB 密钥</value>
+  </data>
+  <data name="BtnUsbRefresh.Content" xml:space="preserve">
+    <value>刷新</value>
+  </data>
+  <data name="BtnRegisterUsb.Content" xml:space="preserve">
+    <value>注册 U 盘…</value>
+  </data>
+  <data name="PwdChangeTitle.Text" xml:space="preserve">
+    <value>修改密码</value>
+  </data>
+  <data name="PwdOld.Header" xml:space="preserve">
+    <value>当前密码</value>
+  </data>
+  <data name="PwdNew.Header" xml:space="preserve">
+    <value>新密码</value>
+  </data>
+  <data name="PwdConfirm.Header" xml:space="preserve">
+    <value>确认新密码</value>
+  </data>
+  <data name="BtnUpdatePassword.Content" xml:space="preserve">
+    <value>更新密码</value>
+  </data>
+  <data name="PwdRecoveryTitle.Text" xml:space="preserve">
+    <value>恢复密钥备份</value>
+  </data>
+  <data name="PwdRecoveryDesc.Text" xml:space="preserve">
+    <value>验证主密码后查看本地加密的离线恢复码。</value>
+  </data>
+  <data name="BtnViewRecovery.Content" xml:space="preserve">
+    <value>查看恢复密钥</value>
+  </data>
+  <data name="BackupTitle.Text" xml:space="preserve">
+    <value>配置备份</value>
+  </data>
+  <data name="BackupDesc.Text" xml:space="preserve">
+    <value>以 JSON 导出或导入受保护应用、可信例外和常规设置。不包含密码、恢复密钥和 USB 密钥。</value>
+  </data>
+  <data name="BtnExportJson.Content" xml:space="preserve">
+    <value>导出 JSON…</value>
+  </data>
+  <data name="BtnImportJson.Content" xml:space="preserve">
+    <value>导入 JSON…</value>
+  </data>
+  <data name="LogTitle.Text" xml:space="preserve">
+    <value>文件活动日志</value>
+  </data>
+  <data name="LogDesc.Text" xml:space="preserve">
+    <value>将被终止的进程和解锁事件写入每日文本日志文件。</value>
+  </data>
+  <data name="SwitchLogging.OnContent" xml:space="preserve">
+    <value>已启用</value>
+  </data>
+  <data name="SwitchLogging.OffContent" xml:space="preserve">
+    <value>已停用</value>
+  </data>
+  <data name="AuditTrustedTitle.Text" xml:space="preserve">
+    <value>可信例外</value>
+  </data>
+  <data name="AuditTrustedParents.Text" xml:space="preserve">
+    <value>可信父进程</value>
+  </data>
+  <data name="BtnUntrustParent.ToolTipService.ToolTip" xml:space="preserve">
+    <value>移除信任</value>
+  </data>
+  <data name="AuditTrustedCommands.Text" xml:space="preserve">
+    <value>可信命令</value>
+  </data>
+  <data name="BtnEditCommand.ToolTipService.ToolTip" xml:space="preserve">
+    <value>编辑信任规则</value>
+  </data>
+  <data name="BtnUntrustCommand.ToolTipService.ToolTip" xml:space="preserve">
+    <value>移除信任</value>
+  </data>
+  <data name="AuditGhostTitle.Text" xml:space="preserve">
+    <value>已拦截的后台进程</value>
+  </data>
+  <data name="BtnClearAudit.Content" xml:space="preserve">
+    <value>清空全部</value>
+  </data>
+  <data name="BtnRefreshAudit.Content" xml:space="preserve">
+    <value>刷新</value>
+  </data>
+  <data name="AuditParentLabel.Text" xml:space="preserve">
+    <value>父进程：</value>
+  </data>
+  <data name="AuditCmdLabel.Text" xml:space="preserve">
+    <value>命令行：</value>
+  </data>
+  <data name="BtnTrustParent.Content" xml:space="preserve">
+    <value>信任父进程</value>
+  </data>
+  <data name="BtnTrustCommand.Content" xml:space="preserve">
+    <value>信任命令</value>
+  </data>
+  <data name="BtnIgnoreLog.Content" xml:space="preserve">
+    <value>忽略</value>
+  </data>
+  <data name="BtnIgnoreLog.ToolTipService.ToolTip" xml:space="preserve">
+    <value>删除此条日志</value>
+  </data>
+  <data name="AboutVersion.Text" xml:space="preserve">
+    <value>版本 1.2.0</value>
+  </data>
+  <data name="AboutDesc.Text" xml:space="preserve">
+    <value>由 Osman Onur Koç 开发的 Windows 系统级应用锁。</value>
+  </data>
+  <data name="BtnCopyVersion.Content" xml:space="preserve">
+    <value>复制版本号</value>
+  </data>
+  <data name="AboutUpdatesTitle.Text" xml:space="preserve">
+    <value>更新</value>
+  </data>
+  <data name="UpdateStatus.Text" xml:space="preserve">
+    <value>前往 GitHub 检查最新版本。</value>
+  </data>
+  <data name="BtnDownloadUpdate.Content" xml:space="preserve">
+    <value>在 GitHub 下载</value>
+  </data>
+  <data name="BtnCheckUpdates.Content" xml:space="preserve">
+    <value>检查更新</value>
+  </data>
+  <data name="AboutLinksTitle.Text" xml:space="preserve">
+    <value>链接与资源</value>
+  </data>
+  <data name="LinkRepo.Content" xml:space="preserve">
+    <value>GitHub 仓库</value>
+  </data>
+  <data name="LinkReleases.Content" xml:space="preserve">
+    <value>发布与更新日志</value>
+  </data>
+  <data name="LinkIssue.Content" xml:space="preserve">
+    <value>反馈问题</value>
+  </data>
+  <data name="LinkSite.Content" xml:space="preserve">
+    <value>开发者网站（osmanonurkoc.com）</value>
+  </data>
+  <data name="AboutLicenseTitle.Text" xml:space="preserve">
+    <value>许可证</value>
+  </data>
+  <data name="AboutLicenseDesc.Text" xml:space="preserve">
+    <value>SecureAppLocker 是基于 MIT 许可证发布的开源软件。</value>
+  </data>
+  <data name="LinkLicense.Content" xml:space="preserve">
+    <value>在 GitHub 查看 MIT 许可证</value>
+  </data>
+  <data name="Auth_PasswordPlaceholder" xml:space="preserve">
+    <value>请输入主密码</value>
+  </data>
+  <data name="Auth_Title" xml:space="preserve">
+    <value>需要身份验证</value>
+  </data>
+  <data name="Auth_Login" xml:space="preserve">
+    <value>登录</value>
+  </data>
+  <data name="Auth_Recover" xml:space="preserve">
+    <value>恢复</value>
+  </data>
+  <data name="Common_Cancel" xml:space="preserve">
+    <value>取消</value>
+  </data>
+  <data name="Auth_Invalid" xml:space="preserve">
+    <value>主密码错误，请重试。</value>
+  </data>
+  <data name="Rec_KeyPlaceholder" xml:space="preserve">
+    <value>输入恢复密钥（SAL-XXXX…）</value>
+  </data>
+  <data name="Rec_NewPlaceholder" xml:space="preserve">
+    <value>输入新的主密码</value>
+  </data>
+  <data name="Rec_ConfirmPlaceholder" xml:space="preserve">
+    <value>确认新的主密码</value>
+  </data>
+  <data name="Rec_Title" xml:space="preserve">
+    <value>离线主密码恢复</value>
+  </data>
+  <data name="Rec_Reset" xml:space="preserve">
+    <value>重置密码</value>
+  </data>
+  <data name="Rec_Back" xml:space="preserve">
+    <value>返回登录</value>
+  </data>
+  <data name="Rec_None" xml:space="preserve">
+    <value>尚未生成任何恢复密钥。</value>
+  </data>
+  <data name="Rec_Invalid" xml:space="preserve">
+    <value>恢复密钥无效，请检查后重试。</value>
+  </data>
+  <data name="Rec_Mismatch" xml:space="preserve">
+    <value>新密码不一致或为空。</value>
+  </data>
+  <data name="Common_IpcSaveFailed" xml:space="preserve">
+    <value>通过 IPC 保存配置失败。</value>
+  </data>
+  <data name="Rec_Success" xml:space="preserve">
+    <value>已通过恢复密钥成功重置主密码。</value>
+  </data>
+  <data name="Setup_FirstTime" xml:space="preserve">
+    <value>首次使用：请设置新的主密码。</value>
+  </data>
+  <data name="Audit_Cleared" xml:space="preserve">
+    <value>已清空全部审计日志。</value>
+  </data>
+  <data name="Trust_ParentLabel" xml:space="preserve">
+    <value>父进程名称（支持 * 通配符）：</value>
+  </data>
+  <data name="Trust_ParentHint" xml:space="preserve">
+    <value>可使用 '*' 通配符匹配变化的版本号（例如 'VSCodeUserSetup-*.tmp'）。</value>
+  </data>
+  <data name="Trust_ParentTitle" xml:space="preserve">
+    <value>信任父进程</value>
+  </data>
+  <data name="Trust_ParentBtn" xml:space="preserve">
+    <value>信任父进程</value>
+  </data>
+  <data name="Trust_CmdParentLabel" xml:space="preserve">
+    <value>父进程（支持 * 通配符）：</value>
+  </data>
+  <data name="Trust_CmdSnippetLabel" xml:space="preserve">
+    <value>命令片段：</value>
+  </data>
+  <data name="Trust_CmdHint" xml:space="preserve">
+    <value>每次启动时，随机会话 ID、管道名等动态参数都会变化。请将下面的命令片段精简为固定的唯一关键字（例如 'xdm-app-host.exe'），以便匹配后续执行。</value>
+  </data>
+  <data name="Trust_CmdTitle" xml:space="preserve">
+    <value>信任命令片段</value>
+  </data>
+  <data name="Trust_CmdBtn" xml:space="preserve">
+    <value>信任该片段</value>
+  </data>
+  <data name="Trust_CmdAdded" xml:space="preserve">
+    <value>命令规则已添加到可信列表。</value>
+  </data>
+  <data name="Trust_CmdExists" xml:space="preserve">
+    <value>该命令规则已在可信列表中。</value>
+  </data>
+  <data name="Trust_CmdEditHint" xml:space="preserve">
+    <value>编辑命令片段。仅保留固定的唯一关键字，以便匹配后续执行。</value>
+  </data>
+  <data name="Trust_EditTitle" xml:space="preserve">
+    <value>编辑可信规则</value>
+  </data>
+  <data name="Trust_EditSave" xml:space="preserve">
+    <value>保存更改</value>
+  </data>
+  <data name="Trust_CmdUpdated" xml:space="preserve">
+    <value>命令规则已更新。</value>
+  </data>
+  <data name="Trust_CmdRemoved" xml:space="preserve">
+    <value>命令规则已从可信列表中移除。</value>
+  </data>
+  <data name="Audit_Refreshed" xml:space="preserve">
+    <value>审计日志已刷新。</value>
+  </data>
+  <data name="PageTitle_Apps" xml:space="preserve">
+    <value>应用</value>
+  </data>
+  <data name="PageTitle_Protection" xml:space="preserve">
+    <value>保护</value>
+  </data>
+  <data name="PageTitle_UsbKeys" xml:space="preserve">
+    <value>USB 密钥</value>
+  </data>
+  <data name="PageTitle_Password" xml:space="preserve">
+    <value>密码</value>
+  </data>
+  <data name="PageTitle_BackupLogs" xml:space="preserve">
+    <value>备份与日志</value>
+  </data>
+  <data name="PageTitle_Audit" xml:space="preserve">
+    <value>审计日志</value>
+  </data>
+  <data name="PageTitle_About" xml:space="preserve">
+    <value>关于</value>
+  </data>
+  <data name="Common_Copied" xml:space="preserve">
+    <value>已复制！</value>
+  </data>
+  <data name="Common_CopyVersion" xml:space="preserve">
+    <value>复制版本号</value>
+  </data>
+  <data name="Update_Checking" xml:space="preserve">
+    <value>正在检查更新…</value>
+  </data>
+  <data name="File_SelectAppTitle" xml:space="preserve">
+    <value>选择要锁定的应用</value>
+  </data>
+  <data name="Start_None" xml:space="preserve">
+    <value>开始菜单中未找到其他 Win32 应用。</value>
+  </data>
+  <data name="Start_SearchPlaceholder" xml:space="preserve">
+    <value>搜索应用…</value>
+  </data>
+  <data name="Start_Title" xml:space="preserve">
+    <value>从开始菜单选择</value>
+  </data>
+  <data name="Start_Add" xml:space="preserve">
+    <value>添加所选</value>
+  </data>
+  <data name="Start_UtilitiesHeader" xml:space="preserve">
+    <value>卸载程序与实用工具</value>
+  </data>
+  <data name="Start_AddedOne" xml:space="preserve">
+    <value>已添加 1 个应用。点击“保存配置”以生效。</value>
+  </data>
+  <data name="Start_AlreadyListed" xml:space="preserve">
+    <value>所选应用已在保护列表中。</value>
+  </data>
+  <data name="File_ExportTitle" xml:space="preserve">
+    <value>导出配置备份</value>
+  </data>
+  <data name="File_ImportTitle" xml:space="preserve">
+    <value>导入配置备份</value>
+  </data>
+  <data name="Usb_NoneRegistered" xml:space="preserve">
+    <value>尚未注册任何 USB 密钥。</value>
+  </data>
+  <data name="Usb_NotConnected" xml:space="preserve">
+    <value>已注册的 USB 密钥未连接。</value>
+  </data>
+  <data name="Usb_NoDrives" xml:space="preserve">
+    <value>未检测到 USB 存储设备。请插入 U 盘后重试。</value>
+  </data>
+  <data name="Usb_KeyLabelHeader" xml:space="preserve">
+    <value>密钥名称</value>
+  </data>
+  <data name="Usb_KeyLabelPlaceholder" xml:space="preserve">
+    <value>例如：主 USB 密钥</value>
+  </data>
+  <data name="Usb_ProvisionInfo" xml:space="preserve">
+    <value>将在所选 U 盘上写入一个隐藏的 256 位密钥文件（.salkey），并与该盘的硬件 ID 和卷 GUID 绑定。</value>
+  </data>
+  <data name="Usb_RegisterTitle" xml:space="preserve">
+    <value>注册硬件 USB 密钥</value>
+  </data>
+  <data name="Usb_RegisterBtn" xml:space="preserve">
+    <value>注册</value>
+  </data>
+  <data name="Backup_Invalid" xml:space="preserve">
+    <value>所选文件不是有效的 SecureAppLocker 备份。</value>
+  </data>
+  <data name="Backup_ParseFailed" xml:space="preserve">
+    <value>解析所选备份文件失败。</value>
+  </data>
+  <data name="Backup_ImportTitle" xml:space="preserve">
+    <value>导入配置备份</value>
+  </data>
+  <data name="Backup_Merge" xml:space="preserve">
+    <value>合并</value>
+  </data>
+  <data name="Backup_ReplaceAll" xml:space="preserve">
+    <value>全部替换</value>
+  </data>
+  <data name="Backup_IpcFailed" xml:space="preserve">
+    <value>通过 IPC 保存导入的配置失败。</value>
+  </data>
+  <data name="Backup_Restored" xml:space="preserve">
+    <value>已从备份恢复配置。</value>
+  </data>
+  <data name="Backup_Merged" xml:space="preserve">
+    <value>备份规则已合并到当前配置。</value>
+  </data>
+  <data name="Pwd_Empty" xml:space="preserve">
+    <value>新密码不能为空。</value>
+  </data>
+  <data name="Pwd_Mismatch" xml:space="preserve">
+    <value>两次输入的新密码不一致。</value>
+  </data>
+  <data name="Pwd_InvalidChars" xml:space="preserve">
+    <value>密码包含无效字符。请仅使用英文字母、数字和标准标点符号。</value>
+  </data>
+  <data name="Pwd_IncorrectCurrent" xml:space="preserve">
+    <value>当前密码不正确。</value>
+  </data>
+  <data name="Pwd_Updated" xml:space="preserve">
+    <value>主密码已成功更新。</value>
+  </data>
+  <data name="Recovery_CopyBtn" xml:space="preserve">
+    <value>复制到剪贴板</value>
+  </data>
+  <data name="Recovery_SavedBtn" xml:space="preserve">
+    <value>我已保存</value>
+  </data>
+  <data name="Recovery_NoneView" xml:space="preserve">
+    <value>没有可查看的恢复密钥。请修改主密码以生成一个。</value>
+  </data>
+  <data name="Recovery_VerifyHint" xml:space="preserve">
+    <value>请验证主密码以查看恢复密钥。</value>
+  </data>
+  <data name="Recovery_VerifyTitle" xml:space="preserve">
+    <value>验证密码</value>
+  </data>
+  <data name="Recovery_VerifyBtn" xml:space="preserve">
+    <value>验证</value>
+  </data>
+  <data name="Common_IncorrectPassword" xml:space="preserve">
+    <value>密码不正确，请重试。</value>
+  </data>
+  <data name="Common_IpcUnavailable" xml:space="preserve">
+    <value>通过 IPC 保存配置失败，服务可能不可用。</value>
+  </data>
+  <data name="Update_ParseFailed" xml:space="preserve">
+    <value>解析 GitHub 版本信息失败。</value>
+  </data>
+  <data name="Update_Timeout" xml:space="preserve">
+    <value>检查更新超时。</value>
+  </data>
+  <data name="Update_Unreachable" xml:space="preserve">
+    <value>无法访问 GitHub，请检查网络连接。</value>
+  </data>
+  <data name="Trust_ParentAdded" xml:space="preserve">
+    <value>'{0}' 已添加到可信父进程。</value>
+  </data>
+  <data name="Trust_ParentExists" xml:space="preserve">
+    <value>'{0}' 已在可信列表中。</value>
+  </data>
+  <data name="Trust_ParentRemoved" xml:space="preserve">
+    <value>'{0}' 已从可信父进程中移除。</value>
+  </data>
+  <data name="About_Version" xml:space="preserve">
+    <value>版本 {0}</value>
+  </data>
+  <data name="Update_OpenFailed" xml:space="preserve">
+    <value>打开发布页面失败：{0}</value>
+  </data>
+  <data name="Update_Available" xml:space="preserve">
+    <value>发现新版本：v{0}（当前：v{1}）。</value>
+  </data>
+  <data name="Update_UpToDate" xml:space="preserve">
+    <value>已是最新版本（v{0}）。</value>
+  </data>
+  <data name="Apps_AlreadyListed" xml:space="preserve">
+    <value>{0} 已在保护列表中。</value>
+  </data>
+  <data name="Apps_PickerFailed" xml:space="preserve">
+    <value>打开文件选择器或读取元数据失败：{0}</value>
+  </data>
+  <data name="Start_ScanFailed" xml:space="preserve">
+    <value>扫描开始菜单应用失败：{0}</value>
+  </data>
+  <data name="Start_AddCount" xml:space="preserve">
+    <value>添加所选（{0}）</value>
+  </data>
+  <data name="Start_AddedMany" xml:space="preserve">
+    <value>已添加 {0} 个应用。点击“保存配置”以生效。</value>
+  </data>
+  <data name="Hardening_Enabled" xml:space="preserve">
+    <value>系统加固已启用：系统工具已被锁定。</value>
+  </data>
+  <data name="Logging_Enabled" xml:space="preserve">
+    <value>文件活动日志已启用。</value>
+  </data>
+  <data name="Usb_Connected" xml:space="preserve">
+    <value>已连接并生效：{0}（{1}）</value>
+  </data>
+  <data name="Usb_ScanFailed" xml:space="preserve">
+    <value>扫描 USB 驱动器失败：{0}</value>
+  </data>
+  <data name="Usb_Details" xml:space="preserve">
+    <value>卷 GUID：{0}
+硬件 ID：{1}</value>
+  </data>
+  <data name="Usb_Registered" xml:space="preserve">
+    <value>USB 密钥 '{0}' 已注册。</value>
+  </data>
+  <data name="Usb_RegisterFailed" xml:space="preserve">
+    <value>注册 USB 密钥失败：{0}</value>
+  </data>
+  <data name="Usb_Revoked" xml:space="preserve">
+    <value>USB 密钥 '{0}' 已吊销。</value>
+  </data>
+  <data name="Backup_Exported" xml:space="preserve">
+    <value>配置已导出到 {0}。</value>
+  </data>
+  <data name="Backup_ExportFailed" xml:space="preserve">
+    <value>导出配置失败：{0}</value>
+  </data>
+  <data name="Backup_ImportFailed" xml:space="preserve">
+    <value>导入配置失败：{0}</value>
+  </data>
+  <data name="Recovery_GeneratedTitle" xml:space="preserve">
+    <value>已生成恢复码</value>
+  </data>
+  <data name="Common_SaveFailed" xml:space="preserve">
+    <value>保存配置失败：{0}</value>
+  </data>
+  <data name="Recovery_SaveHint" xml:space="preserve">
+    <value>{0}
+
+请将其安全地离线保存。忘记密码时需要用它来重置。</value>
+  </data>
+  <data name="Recovery_ViewTitle" xml:space="preserve">
+    <value>恢复密钥备份</value>
+  </data>
+  <data name="Recovery_DecryptFailed" xml:space="preserve">
+    <value>解密恢复密钥失败：{0}</value>
+  </data>
+  <data name="Prot_Activated" xml:space="preserve">
+    <value>保护已启用。</value>
+  </data>
+  <data name="Prot_Paused" xml:space="preserve">
+    <value>保护已暂停 {0} 分钟，将自动恢复。</value>
+  </data>
+  <data name="Prot_PauseStatus" xml:space="preserve">
+    <value>已暂停。将在 {0} 分 {1:D2} 秒后（{2}）自动恢复。</value>
+  </data>
+  <data name="Update_HttpFailed" xml:space="preserve">
+    <value>无法检查更新（HTTP {0}）。</value>
+  </data>
+  <data name="Hardening_Disabled" xml:space="preserve">
+    <value>系统加固已停用。</value>
+  </data>
+  <data name="Logging_Disabled" xml:space="preserve">
+    <value>文件活动日志已停用。</value>
+  </data>
+  <data name="Prot_Deactivated" xml:space="preserve">
+    <value>保护已停用。</value>
+  </data>
+  <data name="Recovery_GeneratedSubtitle" xml:space="preserve">
+    <value>您的离线恢复码：</value>
+  </data>
+  <data name="Recovery_ViewSubtitle" xml:space="preserve">
+    <value>您当前的恢复码：</value>
+  </data>
+  <data name="Common_ConfigSaved" xml:space="preserve">
+    <value>配置已保存。</value>
+  </data>
+  <data name="Backup_Summary" xml:space="preserve">
+    <value>受保护应用：{0}
+系统加固：{1}
+可信父进程：{2}
+可信命令：{3}
+解锁模式：{4}（{5} 分钟，{6} 毫秒）
+
+“合并”会补充缺失的规则并保留当前设置；“全部替换”会覆盖当前的规则和设置。主密码和恢复密钥不会被修改。</value>
+  </data>
+  <data name="Backup_SummaryHardeningOn" xml:space="preserve">
+    <value>已启用</value>
+  </data>
+  <data name="Backup_SummaryHardeningOff" xml:space="preserve">
+    <value>已停用</value>
+  </data>
+  <data name="Backup_ModeAppSpecific" xml:space="preserve">
+    <value>按应用解锁</value>
+  </data>
+  <data name="Backup_ModeGlobal" xml:space="preserve">
+    <value>全局解锁</value>
+  </data>
+  <data name="LangTitle.Text" xml:space="preserve">
+    <value>语言</value>
+  </data>
+  <data name="LangDesc.Text" xml:space="preserve">
+    <value>选择界面语言，重启应用后生效。</value>
+  </data>
+  <data name="LangOptSystem.Content" xml:space="preserve">
+    <value>跟随系统</value>
+  </data>
+  <data name="LangOptZh.Content" xml:space="preserve">
+    <value>简体中文</value>
+  </data>
+  <data name="LangOptEn.Content" xml:space="preserve">
+    <value>English</value>
+  </data>
+  <data name="Lang_Changed" xml:space="preserve">
+    <value>语言已更改，重启应用后生效。</value>
+  </data>
+</root>

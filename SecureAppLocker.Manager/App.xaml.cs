@@ -1,5 +1,7 @@
 using System;
 using Microsoft.UI.Xaml;
+using Microsoft.Windows.Globalization;
+using SecureAppLocker.Core;
 
 namespace SecureAppLocker.Manager
 {
@@ -9,6 +11,7 @@ namespace SecureAppLocker.Manager
 
 		public App()
 		{
+			ApplicationLanguages.PrimaryLanguageOverride = AppLanguage.Resolve();
 			this.InitializeComponent();
 		}
 
